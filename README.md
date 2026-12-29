@@ -21,6 +21,37 @@ The original React and Node projects are separate. This clone uses one SQLite fi
 
 Login page: http://localhost:5174/admin/login
 
+## Cloned from GitHub (no database in the repo)
+
+`server/data/becafe.sqlite`, `server/.env`, and `.env.local` are **not** in Git. A fresh `git clone` has schema + form JSON in the repo, but **you must create the SQLite file on that machine** (or copy it from your old PC).
+
+**Fresh database (demo login, not your full migrated data):**
+
+```bash
+# Terminal 1 — API (from repo root)
+cd server
+copy .env.example .env          # Windows; use cp on Linux/macOS
+# Edit server/.env: use relative paths (see .env.example), set JWT_SECRET and JWT_REFRESH_SECRET (32+ chars each)
+mkdir data                      # skip if server/data already exists
+npm install
+npm run prisma:generate
+npm run prisma:db:push
+npm run sqlite:init
+npm run prisma:seed
+npm run dev
+```
+
+```bash
+# Terminal 2 — Next.js (from repo root)
+copy .env.example .env.local    # or create .env.local — see section below
+npm install
+npm run dev
+```
+
+Login: `admin@example.com` / `password123` (from seed). Optional: `npm run sqlite:seed` in `server` loads form definitions from `server/data/cassandra/form-migration` when present.
+
+**Same data as your current machine:** stop the API on the old PC, copy `server/data/becafe.sqlite` (and `-wal` / `-shm` if they exist), fix `DATABASE_URL` / `SQLITE_PATH` in `server/.env` to the **new** path, then start API + Next.js. Do not rely on paths copied from another machine inside `server/.env`.
+
 Demo users migrated from the current database:
 
 - `admin@example.com` / `password123`
@@ -449,8 +480,8 @@ From `nextjs/server`:
 **Health check shows database errors**  
 Confirm `server/data/becafe.sqlite` exists and the process user can read and write that folder.
 
-**`better-sqlite3` fails during `npm install`**  
-Install Node 20+ and the native build tools listed in Prerequisites, then run `npm install` again in `server`.
+**`better-sqlite3` fails during `npm install` (Node 26, node-gyp / Python errors)**  
+`better-sqlite3` 11.x has no Windows prebuild for Node 26, so npm tries to compile and asks for Python and C++. Use **`better-sqlite3` ≥ 12.10.0** (this repo pins `^12.11.1`): pull latest, delete `server/node_modules`, run `npm install` in `server`. No build tools needed on Node 26 when the prebuilt binary downloads. On **Node 20 only**, 12.10+ may compile from source unless you use Node 22+ or install the C++ workload from Prerequisites.
 
 **Port 5174 or 3002 is already in use**  
 Stop the other process, or change the Next.js port in `package.json` and the API `PORT` in `server/.env`. If you change the API port, also change `API_UPSTREAM`.
