@@ -1,0 +1,5 @@
+
+{
+  "module": "centralVendor",
+  "searchFields": [&#34;vendorName&#34;, &#34;vendorId&#34;, &#34;contactPerson&#34;, &#34;email&#34;, &#34;phone&#34;, &#34;gstNumber&#34;, &#34;bankAccount&#34;, &#34;address&#34;, &#34;complianceDocument&#34;, &#34;contractReference&#34;, &#34;skuMapping&#34;]
+}

@@ -1,0 +1,7 @@
+
+enum HqUserStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("hq_user_status_enum")
+}

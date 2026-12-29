@@ -1,0 +1,7 @@
+
+enum BosStoreStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("bos_store_status_enum")
+}

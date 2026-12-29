@@ -1,0 +1,4 @@
+{
+  "module": "branch-master",
+  "searchFields": ["branchName", "branchCode", "address"]
+}

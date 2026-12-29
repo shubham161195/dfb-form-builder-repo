@@ -1,0 +1,7 @@
+
+enum CityStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("city_status_enum")
+}

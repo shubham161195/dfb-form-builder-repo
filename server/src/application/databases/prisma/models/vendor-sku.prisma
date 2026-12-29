@@ -1,0 +1,21 @@
+/// Vendor–SKU junction
+/// Many-to-many relation between vendors and SKUs
+model VendorSku {
+  id        Int @id @default(autoincrement())
+  vendorId  Int @map("vendor_id")
+  skuId     Int @map("sku_id")
+  createdBy Int? @map("created_by")
+  updatedBy Int? @map("updated_by")
+  createdAt Int @default(0) @map("created_at")
+  updatedAt Int @default(0) @map("updated_at")
+
+  vendor VendorMaster @relation("vendor_skus", fields: [vendorId], references: [id], onDelete: Cascade)
+  sku    SkuMaster    @relation("sku_vendors", fields: [skuId], references: [id], onDelete: Cascade)
+
+  branchVendorSkus BranchVendorSku[] @relation("vendor_sku_branches")
+
+  @@unique([vendorId, skuId])
+  @@index([vendorId])
+  @@index([skuId])
+  @@map("vendor_skus")
+}

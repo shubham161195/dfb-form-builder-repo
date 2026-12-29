@@ -1,0 +1,439 @@
+# Docker Compose — environment-based execution
+# Default (no profile needed):
+#   docker compose build
+#   docker compose up
+#   → starts infra + app (development); creates .env.development from
+#     .env.example only when .env.local is missing
+#
+# Other environments:
+#   docker compose --profile local|testing|staging|uat|production up
+#
+# Or via npm:
+#   npm run docker:dev | docker:local | docker:testing
+#   npm run docker:staging | docker:uat | docker:production
+
+x-app-environment: &app-environment
+  NODE_OPTIONS: --disable-warning=DEP0176
+  DOCKER_CONTAINER: "true"
+  NOENV: "true"
+  ENCRYPT_DECRYPT_KEY: ${ENCRYPT_DECRYPT_KEY:-0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz}
+  DB_DRIVER: sqlite
+  DATABASE_URL: file:/app/data/becafe.sqlite
+  SQLITE_PATH: /app/data/becafe.sqlite
+  REDIS_HOST: redis
+  REDIS_PORT: "6379"
+  REDIS_PASSWORD: ${REDIS_PASSWORD:-redispassword}
+
+x-app-dev-volumes: &app-dev-volumes
+  - ./src:/app/src:cached
+  - ./_templates:/app/_templates:cached
+  - ./scripts:/app/scripts:cached
+  - ./logs:/app/logs:cached
+  - ./package.json:/app/package.json:ro
+  - ./uploads:/app/uploads:cached
+  - ./data:/app/data:cached
+  - ./tsconfig.json:/app/tsconfig.json:ro
+  - ./nodemon.json:/app/nodemon.json:ro
+  - ./jest.config.js:/app/jest.config.js:ro
+  - app-node-modules:/app/node_modules
+
+x-app-depends: &app-depends
+  ensure-env:
+    condition: service_completed_successfully
+  redis:
+    condition: service_healthy
+
+x-app-logging: &app-logging
+  driver: json-file
+  options:
+    max-size: "50m"
+    max-file: "5"
+
+services:
+  postgres:
+    build:
+      context: .
+      dockerfile: docker/postgres/Dockerfile
+    image: node-mvc-postgres:latest
+    container_name: node-mvc-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres123}
+      POSTGRES_DB: ${POSTGRES_DB:-node_app}
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    networks:
+      - app-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  redis:
+    build:
+      context: ./docker/redis
+      dockerfile: Dockerfile
+    image: node-mvc-redis:latest
+    container_name: node-mvc-redis
+    restart: unless-stopped
+    security_opt:
+      - label:disable
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD:-redispassword}
+    ports:
+      - "${REDIS_PORT:-6380}:6379"
+    volumes:
+      - redis-data:/data
+      - redis-logs:/var/log/redis
+    networks:
+      - app-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "--raw", "incr", "ping"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    deploy:
+      resources:
+        limits:
+          cpus: "1"
+          memory: 512M
+        reservations:
+          cpus: "0.25"
+          memory: 128M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    labels:
+      - "com.node-architecture.service=cache"
+      - "com.node-architecture.description=Redis cache server"
+
+  # ---------------------------------------------------------------------------
+  # Bootstrap host env files before the app starts
+  # Creates ONLY .env.development from .env.example when .env.local is missing.
+  # Never creates .env.local / .env / .env.testing / .env.staging / .env.uat /
+  # .env.production. Never overwrites an existing .env.development.
+  # ---------------------------------------------------------------------------
+  ensure-env:
+    image: busybox:1.36
+    container_name: node-mvc-ensure-env
+    volumes:
+      - ./:/workspace
+    working_dir: /workspace
+    restart: "no"
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        if [ ! -f .env.example ]; then
+          echo ">> ERROR: .env.example not found"
+          exit 1
+        fi
+        sed -i 's/\r$//' scripts/ensure-env.sh 2>/dev/null || true
+        chmod +x scripts/ensure-env.sh
+        /bin/sh scripts/ensure-env.sh
+
+  # ---------------------------------------------------------------------------
+  # Application services
+  # Default `app` (no profile) → development — works with: docker compose up
+  # Profile targets: local | testing | staging | uat | production
+  # ---------------------------------------------------------------------------
+
+  # Default development app (docker compose build && docker compose up)
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: development
+      args:
+        NODE_VERSION: 24
+        ALPINE_VERSION: 3.21
+        APP_ENV: development
+    image: node-mvc-app:development
+    container_name: node-mvc-app-development
+    restart: unless-stopped
+    env_file:
+      - path: .env.development
+        required: false
+      - path: .env
+        required: false
+    environment:
+      <<: *app-environment
+      APP_ENV: development
+      NODE_ENV: development
+    ports:
+      - "${PORT:-3000}:3000"
+    volumes: *app-dev-volumes
+    depends_on: *app-depends
+    networks:
+      - app-network
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3000/health', r => process.exit(r.statusCode === 200 ? 0 : 1)).on('error', () => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 4G
+        reservations:
+          cpus: "0.5"
+          memory: 256M
+    logging: *app-logging
+    labels:
+      - "com.node-architecture.service=app"
+      - "com.node-architecture.environment=development"
+
+  app-local:
+    profiles: ["local"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: development
+      args:
+        NODE_VERSION: 24
+        ALPINE_VERSION: 3.21
+        APP_ENV: local
+    image: node-mvc-app:local
+    container_name: node-mvc-app-local
+    restart: unless-stopped
+    env_file:
+      - path: .env.local
+        required: false
+    environment:
+      <<: *app-environment
+      APP_ENV: local
+      NODE_ENV: local
+    ports:
+      - "${PORT:-3000}:3000"
+    volumes: *app-dev-volumes
+    depends_on: *app-depends
+    networks:
+      - app-network
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3000/health', r => process.exit(r.statusCode === 200 ? 0 : 1)).on('error', () => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 1G
+        reservations:
+          cpus: "0.5"
+          memory: 256M
+    logging: *app-logging
+    labels:
+      - "com.node-architecture.service=app"
+      - "com.node-architecture.environment=local"
+
+  app-testing:
+    profiles: ["testing"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: development
+      args:
+        NODE_VERSION: 24
+        ALPINE_VERSION: 3.21
+        APP_ENV: testing
+    image: node-mvc-app:testing
+    container_name: node-mvc-app-testing
+    restart: unless-stopped
+    env_file:
+      - path: .env.testing
+        required: false
+    environment:
+      <<: *app-environment
+      APP_ENV: testing
+      NODE_ENV: testing
+    ports:
+      - "${PORT:-3001}:3000"
+    volumes: *app-dev-volumes
+    depends_on: *app-depends
+    networks:
+      - app-network
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3000/health', r => process.exit(r.statusCode === 200 ? 0 : 1)).on('error', () => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 1G
+        reservations:
+          cpus: "0.5"
+          memory: 256M
+    logging: *app-logging
+    labels:
+      - "com.node-architecture.service=app"
+      - "com.node-architecture.environment=testing"
+
+  app-staging:
+    profiles: ["staging"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: production
+      args:
+        NODE_VERSION: 24
+        ALPINE_VERSION: 3.21
+        APP_ENV: staging
+    image: node-mvc-app:staging
+    container_name: node-mvc-app-staging
+    restart: unless-stopped
+    env_file:
+      - path: .env.staging
+        required: false
+    environment:
+      <<: *app-environment
+      APP_ENV: staging
+      NODE_ENV: staging
+    ports:
+      - "${PORT:-3000}:3000"
+    depends_on: *app-depends
+    networks:
+      - app-network
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3000/health', r => process.exit(r.statusCode === 200 ? 0 : 1)).on('error', () => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 1G
+        reservations:
+          cpus: "0.5"
+          memory: 256M
+    logging: *app-logging
+    labels:
+      - "com.node-architecture.service=app"
+      - "com.node-architecture.environment=staging"
+
+  app-uat:
+    profiles: ["uat"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: production
+      args:
+        NODE_VERSION: 24
+        ALPINE_VERSION: 3.21
+        APP_ENV: uat
+    image: node-mvc-app:uat
+    container_name: node-mvc-app-uat
+    restart: unless-stopped
+    env_file:
+      - path: .env.uat
+        required: false
+    environment:
+      <<: *app-environment
+      APP_ENV: uat
+      NODE_ENV: uat
+    ports:
+      - "${PORT:-3000}:3000"
+    depends_on: *app-depends
+    networks:
+      - app-network
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3000/health', r => process.exit(r.statusCode === 200 ? 0 : 1)).on('error', () => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 1G
+        reservations:
+          cpus: "0.5"
+          memory: 256M
+    logging: *app-logging
+    labels:
+      - "com.node-architecture.service=app"
+      - "com.node-architecture.environment=uat"
+
+  app-production:
+    profiles: ["production"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: production
+      args:
+        NODE_VERSION: 24
+        ALPINE_VERSION: 3.21
+        APP_ENV: production
+    image: node-mvc-app:production
+    container_name: node-mvc-app-production
+    restart: unless-stopped
+    env_file:
+      - path: .env.production
+        required: false
+    environment:
+      <<: *app-environment
+      APP_ENV: production
+      NODE_ENV: production
+    ports:
+      - "${PORT:-3000}:3000"
+    depends_on: *app-depends
+    networks:
+      - app-network
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3000/health', r => process.exit(r.statusCode === 200 ? 0 : 1)).on('error', () => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 1G
+        reservations:
+          cpus: "0.5"
+          memory: 256M
+    logging: *app-logging
+    labels:
+      - "com.node-architecture.service=app"
+      - "com.node-architecture.environment=production"
+
+networks:
+  app-network:
+    driver: bridge
+
+volumes:
+  postgres-data:
+    driver: local
+  app-node-modules:
+    driver: local
+  redis-data:
+    driver: local
+    labels:
+      - "com.node-architecture.volume=redis-data"
+  redis-logs:
+    driver: local
+    labels:
+      - "com.node-architecture.volume=redis-logs"

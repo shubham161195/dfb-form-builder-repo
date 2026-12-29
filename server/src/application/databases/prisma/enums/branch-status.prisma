@@ -1,0 +1,6 @@
+enum BranchStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("branch_status_enum")
+}

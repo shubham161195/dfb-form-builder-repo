@@ -1,0 +1,7 @@
+
+enum ShiftRosterStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("shift_roster_status_enum")
+}

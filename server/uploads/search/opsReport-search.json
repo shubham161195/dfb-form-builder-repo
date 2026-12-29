@@ -1,0 +1,5 @@
+
+{
+  "module": "opsReport",
+  "searchFields": [&#34;reportName&#34;, &#34;storeName&#34;, &#34;period&#34;, &#34;preparedBy&#34;, &#34;summary&#34;]
+}

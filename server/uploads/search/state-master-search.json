@@ -1,0 +1,4 @@
+{
+  "module": "state-master",
+  "searchFields": ["stateName", "stateCode", "gstStateCode"]
+}

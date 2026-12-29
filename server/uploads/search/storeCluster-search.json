@@ -1,0 +1,5 @@
+
+{
+  "module": "storeCluster",
+  "searchFields": [&#34;clusterName&#34;, &#34;clusterId&#34;, &#34;storeName&#34;, &#34;pricingGroup&#34;, &#34;menuMapping&#34;, &#34;clusterState&#34;]
+}

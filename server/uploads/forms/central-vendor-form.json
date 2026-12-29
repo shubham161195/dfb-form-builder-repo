@@ -1,0 +1,370 @@
+{
+  "id": "form_3706d4cc-b411-48ef-8139-c5da3c6dd92e",
+  "formId": "central-vendor-form",
+  "name": "Vendor and Supplier",
+  "description": "Central vendor onboarding, GST, bank, compliance, and SKU mapping.",
+  "moduleUrl": "/admin/vendor-supplier",
+  "seo": {
+    "enabled": false,
+    "title": "",
+    "description": "",
+    "keywords": ""
+  },
+  "customCss": "",
+  "version": 1,
+  "status": "published",
+  "fields": [
+    {
+      "fieldId": "vendor-name",
+      "type": "text",
+      "label": "Company Name",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter company name",
+      "showInList": true
+    },
+    {
+      "fieldId": "vendor-id",
+      "type": "text",
+      "label": "Vendor ID",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter vendor id",
+      "showInList": true
+    },
+    {
+      "fieldId": "contact-person",
+      "type": "text",
+      "label": "Contact Person",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter contact person",
+      "showInList": true
+    },
+    {
+      "fieldId": "email",
+      "type": "email",
+      "label": "Email",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        },
+        {
+          "type": "email",
+          "value": true,
+          "message": "Enter a valid email",
+          "customMessage": "Enter a valid email"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter email",
+      "showInList": true
+    },
+    {
+      "fieldId": "phone",
+      "type": "tel",
+      "label": "Phone",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        },
+        {
+          "type": "phone",
+          "value": true,
+          "message": "Enter a valid phone number",
+          "customMessage": "Enter a valid phone number"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter phone",
+      "showInList": false
+    },
+    {
+      "fieldId": "gst-number",
+      "type": "text",
+      "label": "GST Number",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter gst number",
+      "showInList": false
+    },
+    {
+      "fieldId": "bank-account",
+      "type": "text",
+      "label": "Bank Account",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter bank account",
+      "showInList": false
+    },
+    {
+      "fieldId": "address",
+      "type": "text",
+      "label": "Address",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter address",
+      "showInList": false
+    },
+    {
+      "fieldId": "compliance-document",
+      "type": "text",
+      "label": "Compliance Document",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter compliance document",
+      "showInList": false
+    },
+    {
+      "fieldId": "contract-reference",
+      "type": "text",
+      "label": "Contract Reference",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter contract reference",
+      "showInList": false
+    },
+    {
+      "fieldId": "sku-mapping",
+      "type": "text",
+      "label": "Mapped SKUs",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter mapped skus",
+      "showInList": false
+    }
+  ],
+  "createdBy": "frd-setup",
+  "updatedBy": "frd-setup",
+  "createdAt": "2026-12-12T19:35:46.850Z",
+  "updatedAt": "2026-12-12T19:35:46.916Z",
+  "publishedAt": "2026-12-12T19:35:46.916Z",
+  "inputTypesSnapshot": {
+    "text": {
+      "code": "text",
+      "label": "Text",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_db19e52d-674b-499d-9e58-91815dbd43a1",
+      "createdAt": "2026-11-13T05:55:05.804Z",
+      "updatedAt": "2026-11-13T05:55:05.804Z"
+    },
+    "email": {
+      "code": "email",
+      "label": "Email",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "disabled",
+        "form",
+        "list",
+        "maxlength",
+        "minlength",
+        "multiple",
+        "name",
+        "pattern",
+        "placeholder",
+        "readonly",
+        "required",
+        "size",
+        "value",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_a529e63f-e1b7-4c32-8b62-50e644c7ac93",
+      "createdAt": "2026-11-13T05:55:10.570Z",
+      "updatedAt": "2026-11-13T05:55:10.570Z"
+    },
+    "tel": {
+      "code": "tel",
+      "label": "Telephone",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "dirname",
+        "disabled",
+        "form",
+        "list",
+        "maxlength",
+        "minlength",
+        "name",
+        "pattern",
+        "placeholder",
+        "readonly",
+        "required",
+        "size",
+        "value",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_20703733-652e-4a3a-988f-3ad72bd3aba1",
+      "createdAt": "2026-11-13T05:55:15.941Z",
+      "updatedAt": "2026-11-13T05:55:15.941Z"
+    }
+  },
+  "validationRulesSnapshot": {
+    "required": {
+      "code": "required",
+      "label": "Required",
+      "dataType": "string",
+      "configSchema": {
+        "value": "boolean"
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "email",
+        "tel",
+        "url",
+        "password",
+        "search",
+        "number",
+        "range",
+        "date",
+        "time",
+        "datetime-local",
+        "month",
+        "week",
+        "color",
+        "select",
+        "cascading-select",
+        "radio",
+        "checkbox",
+        "file",
+        "multiselect",
+        "multi-image",
+        "multi-file",
+        "table"
+      ],
+      "active": true,
+      "id": "validation_efd38895-c1a2-4976-bbd9-9f94b6244fa9",
+      "createdAt": "2026-11-02T06:55:51.501Z",
+      "updatedAt": "2026-11-11T10:33:11.764Z"
+    },
+    "email": {
+      "code": "email",
+      "label": "Email",
+      "dataType": "string",
+      "configSchema": {},
+      "message": "Enter a valid email address",
+      "applicableInputTypes": [
+        "email",
+        "text"
+      ],
+      "active": true,
+      "id": "validation_4406c915-720b-4ff9-b9af-8e749fb35004",
+      "createdAt": "2026-11-02T06:55:54.638Z",
+      "updatedAt": "2026-11-02T06:55:54.638Z"
+    },
+    "phone": {
+      "code": "phone",
+      "label": "Phone",
+      "dataType": "string",
+      "configSchema": {},
+      "message": "Enter a 10-digit phone number",
+      "applicableInputTypes": [
+        "tel",
+        "text"
+      ],
+      "active": true,
+      "id": "validation_2af8055e-95c0-4a2f-9f15-7949bf2e02b9",
+      "createdAt": "2026-11-02T06:55:53.594Z",
+      "updatedAt": "2026-11-02T06:55:53.594Z"
+    }
+  }
+}

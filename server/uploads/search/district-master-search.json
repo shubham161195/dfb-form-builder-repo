@@ -1,0 +1,4 @@
+{
+  "module": "district-master",
+  "searchFields": ["districtName"]
+}

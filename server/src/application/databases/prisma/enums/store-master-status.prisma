@@ -1,0 +1,7 @@
+
+enum StoreMasterStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("store_master_status_enum")
+}

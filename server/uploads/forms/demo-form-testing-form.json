@@ -1,0 +1,395 @@
+{
+  "id": "form_e970c6ee-a914-410a-8679-903dd985bc3d",
+  "formId": "demo-form-testing-form",
+  "name": "Demo Form Testing",
+  "description": "",
+  "moduleUrl": "/admin/demo-form-listing",
+  "customCss": "label { color: #1e3a8a; font-weight: 600; }\n.form-control { border: 2px solid #2563eb; border-radius: 8px; background: #f8fbff; }",
+  "seo": {
+    "enabled": false,
+    "title": "",
+    "description": "",
+    "keywords": ""
+  },
+  "version": 3,
+  "status": "published",
+  "fields": [
+    {
+      "fieldId": "name",
+      "type": "text",
+      "label": "Name",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Name is required",
+          "customMessage": "Name is required"
+        },
+        {
+          "type": "maxlength",
+          "value": 20,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        },
+        {
+          "type": "minlength",
+          "value": 3,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "events": [
+        {
+          "code": "onchange",
+          "script": "field.dataset.dfEvent = 'onchange'; field.style.outline = '12px solid #15803d';"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter name"
+    },
+    {
+      "fieldId": "multi-select",
+      "type": "multiselect",
+      "label": "Branches",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "optionsLabelKey": "branch_name",
+      "optionsValueKey": "id",
+      "optionsApiUrl": "http://localhost:5173/api/v1/branches",
+      "className": "form-control"
+    },
+    {
+      "fieldId": "country_id",
+      "type": "select",
+      "label": "Country",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Country is required",
+          "customMessage": "Country is required"
+        }
+      ],
+      "optionsLabelKey": "country_name",
+      "optionsValueKey": "country_id",
+      "optionsApiUrl": "https://apibs.business-standard.com/common/country",
+      "optionsApiExternal": true,
+      "optionsApiCurl": "curl -X GET 'https://apibs.business-standard.com/common/country' -H 'Accept: application/json' -H 'User-Agent: Mozilla/5.0'",
+      "className": "form-control",
+      "placeholder": "Search country"
+    },
+    {
+      "fieldId": "external_state_id",
+      "type": "cascading-select",
+      "label": "State",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "State is required",
+          "customMessage": "State is required"
+        }
+      ],
+      "parentFieldId": "country_id",
+      "optionsLabelKey": "state_name",
+      "optionsValueKey": "state_id",
+      "optionsApiUrl": "https://apibs.business-standard.com/common/state/{parent}",
+      "optionsApiExternal": true,
+      "optionsApiCurl": "curl -X GET 'https://apibs.business-standard.com/common/state/{parent}' -H 'Accept: application/json' -H 'User-Agent: Mozilla/5.0'",
+      "className": "form-control",
+      "placeholder": "Search state"
+    },
+    {
+      "fieldId": "state_id",
+      "type": "select",
+      "label": "Local state",
+      "required": false,
+      "validations": [],
+      "optionsApiUrl": "/states/active/list",
+      "className": "form-control"
+    },
+    {
+      "fieldId": "district_id",
+      "type": "cascading-select",
+      "label": "Local district",
+      "required": false,
+      "validations": [],
+      "parentFieldId": "state_id",
+      "optionsApiUrl": "/districts/active/list",
+      "className": "form-control"
+    },
+    {
+      "fieldId": "city_id",
+      "type": "cascading-select",
+      "label": "City",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "City is required",
+          "customMessage": "City is required"
+        }
+      ],
+      "parentFieldId": "external_state_id",
+      "optionsLabelKey": "city_name",
+      "optionsValueKey": "city_id",
+      "optionsApiUrl": "https://apibs.business-standard.com/common/city/{parent}",
+      "optionsApiExternal": true,
+      "optionsApiCurl": "curl -X GET 'https://apibs.business-standard.com/common/city/{parent}' -H 'Accept: application/json' -H 'User-Agent: Mozilla/5.0'",
+      "className": "form-control",
+      "placeholder": "Search city"
+    },
+    {
+      "fieldId": "multi-images",
+      "type": "multi-image",
+      "label": "Multi Images",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control"
+    },
+    {
+      "fieldId": "menu-items",
+      "type": "table",
+      "label": "Menus",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "tableColumns": [
+        "Item Name",
+        "Price",
+        "Qty"
+      ]
+    }
+  ],
+  "createdBy": "1",
+  "updatedBy": "1",
+  "createdAt": "2026-11-12T08:15:57.832Z",
+  "updatedAt": "2026-11-20T05:44:48.715Z",
+  "publishedAt": "2026-11-20T05:44:48.733Z",
+  "inputTypesSnapshot": {
+    "text": {
+      "code": "text",
+      "label": "Text",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_db19e52d-674b-499d-9e58-91815dbd43a1",
+      "createdAt": "2026-11-13T05:55:05.804Z",
+      "updatedAt": "2026-11-13T05:55:05.804Z"
+    },
+    "multiselect": {
+      "code": "multiselect",
+      "label": "Multiselect",
+      "description": "Choose more than one option",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_980028ba-62f7-4537-896d-c1991b19c53d",
+      "createdAt": "2026-11-13T05:55:05.282Z",
+      "updatedAt": "2026-11-13T05:55:05.282Z"
+    },
+    "select": {
+      "code": "select",
+      "label": "Select",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_0c0f687f-1220-4dd8-983e-2121332ac3e1",
+      "createdAt": "2026-11-13T05:55:07.391Z",
+      "updatedAt": "2026-11-13T05:55:07.391Z"
+    },
+    "cascading-select": {
+      "code": "cascading-select",
+      "label": "Cascading Select",
+      "description": "",
+      "icon": "ޙ",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_264d1977-9a5c-4fc5-92e3-9e2d384f54c9",
+      "createdAt": "2026-11-13T05:55:18.051Z",
+      "updatedAt": "2026-11-13T05:55:18.051Z"
+    },
+    "multi-image": {
+      "code": "multi-image",
+      "label": "Multi image upload",
+      "description": "Upload more than one image",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_cf5d61b9-091a-4cad-9f53-3878ff3ad5a3",
+      "createdAt": "2026-11-13T05:55:03.651Z",
+      "updatedAt": "2026-11-13T05:55:03.651Z"
+    },
+    "table": {
+      "code": "table",
+      "label": "Table",
+      "description": "Repeatable rows with configurable columns stored as JSON",
+      "icon": "",
+      "supportedAttributes": [
+        "tableColumns",
+        "className",
+        "placeholder",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_0a1c478c-d9df-414e-8685-9e7b469e60fe",
+      "createdAt": "2026-11-13T05:55:04.225Z",
+      "updatedAt": "2026-11-13T05:55:04.225Z"
+    }
+  },
+  "validationRulesSnapshot": {
+    "required": {
+      "code": "required",
+      "label": "Required",
+      "dataType": "string",
+      "configSchema": {
+        "value": "boolean"
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "email",
+        "tel",
+        "url",
+        "password",
+        "search",
+        "number",
+        "range",
+        "date",
+        "time",
+        "datetime-local",
+        "month",
+        "week",
+        "color",
+        "select",
+        "cascading-select",
+        "radio",
+        "checkbox",
+        "file",
+        "multiselect",
+        "multi-image",
+        "multi-file",
+        "table"
+      ],
+      "active": true,
+      "id": "validation_efd38895-c1a2-4976-bbd9-9f94b6244fa9",
+      "createdAt": "2026-11-02T06:55:51.501Z",
+      "updatedAt": "2026-11-11T10:33:11.764Z"
+    },
+    "maxlength": {
+      "code": "maxlength",
+      "label": "Maximum Length",
+      "dataType": "number",
+      "configSchema": {
+        "value": {
+          "type": "number",
+          "required": true
+        }
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "search",
+        "email",
+        "password",
+        "tel",
+        "url"
+      ],
+      "active": true,
+      "id": "validation_bf666624-8ffe-4334-a3f0-88b0aaeedf4b",
+      "createdAt": "2026-11-02T06:55:56.196Z",
+      "updatedAt": "2026-11-02T06:55:56.196Z"
+    },
+    "minlength": {
+      "code": "minlength",
+      "label": "Minimum Length",
+      "dataType": "number",
+      "configSchema": {
+        "value": {
+          "type": "number",
+          "required": true
+        }
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "search",
+        "email",
+        "password",
+        "tel",
+        "url"
+      ],
+      "active": true,
+      "id": "validation_15b3922e-eed4-4647-9870-b75f73c9bebd",
+      "createdAt": "2026-11-02T06:55:55.676Z",
+      "updatedAt": "2026-11-02T06:55:55.676Z"
+    }
+  },
+  "jsEventsSnapshot": {
+    "onchange": {
+      "id": "js_event_onchange",
+      "code": "onchange",
+      "label": "On change",
+      "description": "Runs after the field value changes. The script receives event, field, form, and value.",
+      "eventName": "change",
+      "applicableInputTypes": [],
+      "active": true,
+      "createdAt": "2026-11-19T17:20:55.615Z",
+      "updatedAt": "2026-11-19T17:20:55.615Z"
+    }
+  }
+}

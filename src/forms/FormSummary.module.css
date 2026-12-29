@@ -1,0 +1,81 @@
+.summary {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: baseline;
+  margin: 0;
+}
+
+.label {
+  font-weight: 500;
+  color: var(--text-h, #111827);
+}
+
+.value {
+  color: var(--text, #374151);
+  min-width: 0;
+}
+
+.fileList {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.fileItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: 100%;
+}
+
+.thumbnail {
+  width: 36px;
+  height: 36px;
+  object-fit: cover;
+  border-radius: var(--radius-md, 6px);
+  border: 1px solid var(--border-strong, #d1d5db);
+  flex-shrink: 0;
+  background: var(--bg-subtle, #f9fafb);
+}
+
+.fileBadge[hidden] {
+  display: none;
+}
+
+.fileBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md, 6px);
+  border: 1px solid var(--border-strong, #d1d5db);
+  background: var(--bg-subtle, #f9fafb);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--text, #374151);
+}
+
+.chips {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.chip {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  font-size: 0.8rem;
+}

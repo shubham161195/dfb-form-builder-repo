@@ -1,0 +1,7 @@
+enum UserStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+  DELETED   @map("deleted")
+
+  @@map("user_status_enum")
+}

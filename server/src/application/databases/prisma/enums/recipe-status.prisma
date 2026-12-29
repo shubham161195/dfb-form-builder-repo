@@ -1,0 +1,7 @@
+
+enum RecipeStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("recipe_status_enum")
+}

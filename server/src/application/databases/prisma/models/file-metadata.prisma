@@ -1,0 +1,30 @@
+/// File Metadata Model
+/// Represents file metadata stored in the database
+model FileMetadata {
+  id           Int      @id @default(autoincrement())
+  originalName String   @map("original_name")
+  storageKey   String   @unique @map("storage_key")
+  bucket       String
+  mimeType     String   @map("mime_type")
+  size         Int
+  url          String
+  etag         String?
+  category     String?
+  description  String?
+  metadata     String? // JSON stored as text
+  status       String @default("ACTIVE")
+  createdBy    Int?     @map("created_by")
+  updatedBy    Int?     @map("updated_by")
+  createdAt    Int @default(0) @map("created_at")
+  updatedAt    Int @default(0) @map("updated_at")
+
+  // Relations
+  createdByUser UserMaster? @relation("file_created_by", fields: [createdBy], references: [id], onDelete: SetNull)
+  updatedByUser UserMaster? @relation("file_updated_by", fields: [updatedBy], references: [id], onDelete: SetNull)
+  userPhotos   UserMaster[] @relation("user_photo")
+
+  @@index([bucket])
+  @@index([status])
+  @@index([createdBy])
+  @@map("file_metadata")
+}

@@ -1,0 +1,20 @@
+/// User Branch Junction Model
+/// Many-to-many relation between users and branches
+model UserBranch {
+  id        Int      @id @default(autoincrement())
+  userId    Int      @map("user_id")
+  branchId  Int      @map("branch_id")
+  createdBy Int?     @map("created_by")
+  updatedBy Int?     @map("updated_by")
+  createdAt Int @default(0) @map("created_at")
+  updatedAt Int @default(0) @map("updated_at")
+
+  // Relations
+  user      UserMaster   @relation("user_branches", fields: [userId], references: [id], onDelete: Cascade)
+  branch    BranchMaster @relation("branch_users", fields: [branchId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, branchId])
+  @@index([userId])
+  @@index([branchId])
+  @@map("user_branches")
+}

@@ -1,0 +1,5 @@
+
+{
+  "module": "shiftRoster",
+  "searchFields": [&#34;staffName&#34;, &#34;shiftDay&#34;, &#34;shiftDate&#34;, &#34;startTime&#34;, &#34;endTime&#34;, &#34;storeName&#34;]
+}

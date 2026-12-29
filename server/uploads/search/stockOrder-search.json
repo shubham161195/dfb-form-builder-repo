@@ -1,0 +1,5 @@
+
+{
+  "module": "stockOrder",
+  "searchFields": [&#34;orderId&#34;, &#34;storeName&#34;, &#34;itemName&#34;, &#34;orderStatus&#34;, &#34;paymentMethod&#34;, &#34;expiryDate&#34;]
+}

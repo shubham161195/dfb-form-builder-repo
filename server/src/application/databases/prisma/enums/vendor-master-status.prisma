@@ -1,0 +1,7 @@
+
+enum VendorMasterStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("vendor_master_status_enum")
+}

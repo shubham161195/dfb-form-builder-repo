@@ -1,0 +1,7 @@
+
+enum DistrictStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("district_status_enum")
+}

@@ -1,0 +1,309 @@
+{
+  "id": "form_7a309f42-6076-4fa9-9310-678ebb16a5fe",
+  "formId": "cafe-recipe-form",
+  "name": "Recipe Management",
+  "description": "Head Office recipes, ingredients, quantity, and compliance certificates.",
+  "moduleUrl": "/admin/recipe-management",
+  "seo": {
+    "enabled": false,
+    "title": "",
+    "description": "",
+    "keywords": ""
+  },
+  "customCss": "",
+  "version": 1,
+  "status": "published",
+  "fields": [
+    {
+      "fieldId": "recipe-name",
+      "type": "text",
+      "label": "Recipe Name",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter recipe name",
+      "showInList": true
+    },
+    {
+      "fieldId": "recipe-id",
+      "type": "text",
+      "label": "Recipe ID",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter recipe id",
+      "showInList": true
+    },
+    {
+      "fieldId": "sku-name",
+      "type": "text",
+      "label": "Linked SKU",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter linked sku",
+      "showInList": true
+    },
+    {
+      "fieldId": "details",
+      "type": "text",
+      "label": "Description",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter description",
+      "showInList": true
+    },
+    {
+      "fieldId": "preparation-steps",
+      "type": "text",
+      "label": "Preparation Steps",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter preparation steps",
+      "showInList": false
+    },
+    {
+      "fieldId": "ingredient-name",
+      "type": "text",
+      "label": "Ingredient",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter ingredient",
+      "showInList": false
+    },
+    {
+      "fieldId": "quantity",
+      "type": "number",
+      "label": "Quantity",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "showInList": false
+    },
+    {
+      "fieldId": "unit",
+      "type": "select",
+      "label": "Unit",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter unit",
+      "options": [
+        {
+          "label": "ml",
+          "value": "ml"
+        },
+        {
+          "label": "grams",
+          "value": "grams"
+        },
+        {
+          "label": "pieces",
+          "value": "pieces"
+        }
+      ],
+      "showInList": false
+    },
+    {
+      "fieldId": "compliance-certificate",
+      "type": "text",
+      "label": "Compliance Certificate",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter compliance certificate",
+      "showInList": false
+    },
+    {
+      "fieldId": "version-no",
+      "type": "text",
+      "label": "Version",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter version",
+      "showInList": false
+    }
+  ],
+  "createdBy": "frd-setup",
+  "updatedBy": "frd-setup",
+  "createdAt": "2026-12-12T19:35:47.048Z",
+  "updatedAt": "2026-12-12T19:35:47.097Z",
+  "publishedAt": "2026-12-12T19:35:47.097Z",
+  "inputTypesSnapshot": {
+    "text": {
+      "code": "text",
+      "label": "Text",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_db19e52d-674b-499d-9e58-91815dbd43a1",
+      "createdAt": "2026-11-13T05:55:05.804Z",
+      "updatedAt": "2026-11-13T05:55:05.804Z"
+    },
+    "number": {
+      "code": "number",
+      "label": "Number",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "disabled",
+        "form",
+        "list",
+        "max",
+        "min",
+        "name",
+        "placeholder",
+        "readonly",
+        "required",
+        "step",
+        "value",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_09fc90e3-03d0-4c42-99ad-afc2a14b71ff",
+      "createdAt": "2026-11-13T05:55:12.719Z",
+      "updatedAt": "2026-11-13T05:55:12.719Z"
+    },
+    "select": {
+      "code": "select",
+      "label": "Select",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_0c0f687f-1220-4dd8-983e-2121332ac3e1",
+      "createdAt": "2026-11-13T05:55:07.391Z",
+      "updatedAt": "2026-11-13T05:55:07.391Z"
+    }
+  },
+  "validationRulesSnapshot": {
+    "required": {
+      "code": "required",
+      "label": "Required",
+      "dataType": "string",
+      "configSchema": {
+        "value": "boolean"
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "email",
+        "tel",
+        "url",
+        "password",
+        "search",
+        "number",
+        "range",
+        "date",
+        "time",
+        "datetime-local",
+        "month",
+        "week",
+        "color",
+        "select",
+        "cascading-select",
+        "radio",
+        "checkbox",
+        "file",
+        "multiselect",
+        "multi-image",
+        "multi-file",
+        "table"
+      ],
+      "active": true,
+      "id": "validation_efd38895-c1a2-4976-bbd9-9f94b6244fa9",
+      "createdAt": "2026-11-02T06:55:51.501Z",
+      "updatedAt": "2026-11-11T10:33:11.764Z"
+    }
+  }
+}

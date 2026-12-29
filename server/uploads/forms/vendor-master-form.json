@@ -1,0 +1,112 @@
+{
+  "formId": "vendor-master-form",
+  "title": "Vendor Master",
+  "submitUrl": "/forms/vendor-master",
+  "className": "form-vendor-master",
+  "fields": [
+    {
+      "name": "name",
+      "id": "vendor-master-name",
+      "className": "field-name",
+      "inputClassName": "input-name",
+      "label": "Name",
+      "type": "text",
+      "placeholder": "Enter vendor name",
+      "validations": {
+        "required": true,
+        "customErrorMessage": "Name is required"
+      }
+    },
+    {
+      "name": "description",
+      "id": "vendor-master-description",
+      "className": "field-description",
+      "inputClassName": "input-description",
+      "label": "Description",
+      "type": "textarea",
+      "placeholder": "Enter description"
+    },
+    {
+      "name": "phone1",
+      "id": "vendor-master-phone1",
+      "className": "field-phone1",
+      "inputClassName": "input-phone1",
+      "label": "Phone 1",
+      "type": "number",
+      "placeholder": "9876543210",
+      "validations": {
+        "required": true,
+        "integer": true,
+        "customErrorMessage": "Phone 1 is required"
+      }
+    },
+    {
+      "name": "phone2",
+      "id": "vendor-master-phone2",
+      "className": "field-phone2",
+      "inputClassName": "input-phone2",
+      "label": "Phone 2",
+      "type": "number",
+      "placeholder": "9876543210",
+      "validations": {
+        "required": true,
+        "integer": true,
+        "customErrorMessage": "Phone 2 is required"
+      }
+    },
+    {
+      "name": "email",
+      "id": "vendor-master-email",
+      "className": "field-email",
+      "inputClassName": "input-email",
+      "label": "Email",
+      "type": "text",
+      "placeholder": "vendor@example.com",
+      "validations": {
+        "required": true,
+        "patternKey": "email",
+        "messageKey": "emailFormat"
+      }
+    },
+    {
+      "name": "addess",
+      "id": "vendor-master-addess",
+      "className": "field-addess",
+      "inputClassName": "input-addess",
+      "label": "Address",
+      "type": "textarea",
+      "placeholder": "Enter address",
+      "validations": {
+        "required": true,
+        "customErrorMessage": "Address is required"
+      }
+    },
+    {
+      "name": "Note",
+      "id": "vendor-master-note",
+      "className": "field-note",
+      "inputClassName": "input-note",
+      "label": "Note",
+      "type": "textarea",
+      "placeholder": "Enter note",
+      "validations": {
+        "required": true,
+        "customErrorMessage": "Note is required"
+      }
+    },
+    {
+      "name": "status",
+      "id": "vendor-master-status",
+      "className": "field-status",
+      "inputClassName": "input-status",
+      "label": "Status",
+      "type": "select",
+      "defaultValue": "active",
+      "value": "active",
+      "options": [
+        { "label": "Active", "value": "active" },
+        { "label": "Inactive", "value": "inactive" }
+      ]
+    }
+  ]
+}

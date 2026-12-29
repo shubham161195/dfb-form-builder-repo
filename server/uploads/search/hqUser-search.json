@@ -1,0 +1,5 @@
+
+{
+  "module": "hqUser",
+  "searchFields": [&#34;fullName&#34;, &#34;email&#34;, &#34;phone&#34;, &#34;roleName&#34;, &#34;region&#34;, &#34;storeName&#34;, &#34;auditNotes&#34;]
+}

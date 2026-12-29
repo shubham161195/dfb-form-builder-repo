@@ -1,0 +1,224 @@
+{
+  "id": "form_e15f7567-a6ae-4136-9f9d-300b24cb7968",
+  "formId": "store-cluster-form",
+  "name": "Cluster Management",
+  "description": "Store clusters for menu visibility, pricing, and store mapping.",
+  "moduleUrl": "/admin/cluster-management",
+  "seo": {
+    "enabled": false,
+    "title": "",
+    "description": "",
+    "keywords": ""
+  },
+  "customCss": "",
+  "version": 1,
+  "status": "published",
+  "fields": [
+    {
+      "fieldId": "cluster-name",
+      "type": "select",
+      "label": "Cluster Name",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter cluster name",
+      "options": [
+        {
+          "label": "Metro",
+          "value": "metro"
+        },
+        {
+          "label": "Non-metro",
+          "value": "non-metro"
+        },
+        {
+          "label": "Special",
+          "value": "special"
+        }
+      ],
+      "showInList": true
+    },
+    {
+      "fieldId": "cluster-id",
+      "type": "text",
+      "label": "Cluster ID",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter cluster id",
+      "showInList": true
+    },
+    {
+      "fieldId": "store-name",
+      "type": "text",
+      "label": "Mapped Store",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter mapped store",
+      "showInList": true
+    },
+    {
+      "fieldId": "pricing-group",
+      "type": "text",
+      "label": "Pricing Configuration",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter pricing configuration",
+      "showInList": true
+    },
+    {
+      "fieldId": "menu-mapping",
+      "type": "text",
+      "label": "Menu Mapping",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter menu mapping",
+      "showInList": false
+    },
+    {
+      "fieldId": "cluster-state",
+      "type": "select",
+      "label": "Cluster State",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter cluster state",
+      "options": [
+        {
+          "label": "Active",
+          "value": "active"
+        },
+        {
+          "label": "Inactive",
+          "value": "inactive"
+        }
+      ],
+      "showInList": false
+    }
+  ],
+  "createdBy": "frd-setup",
+  "updatedBy": "frd-setup",
+  "createdAt": "2026-12-12T19:35:47.215Z",
+  "updatedAt": "2026-12-12T19:35:47.251Z",
+  "publishedAt": "2026-12-12T19:35:47.252Z",
+  "inputTypesSnapshot": {
+    "select": {
+      "code": "select",
+      "label": "Select",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_0c0f687f-1220-4dd8-983e-2121332ac3e1",
+      "createdAt": "2026-11-13T05:55:07.391Z",
+      "updatedAt": "2026-11-13T05:55:07.391Z"
+    },
+    "text": {
+      "code": "text",
+      "label": "Text",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_db19e52d-674b-499d-9e58-91815dbd43a1",
+      "createdAt": "2026-11-13T05:55:05.804Z",
+      "updatedAt": "2026-11-13T05:55:05.804Z"
+    }
+  },
+  "validationRulesSnapshot": {
+    "required": {
+      "code": "required",
+      "label": "Required",
+      "dataType": "string",
+      "configSchema": {
+        "value": "boolean"
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "email",
+        "tel",
+        "url",
+        "password",
+        "search",
+        "number",
+        "range",
+        "date",
+        "time",
+        "datetime-local",
+        "month",
+        "week",
+        "color",
+        "select",
+        "cascading-select",
+        "radio",
+        "checkbox",
+        "file",
+        "multiselect",
+        "multi-image",
+        "multi-file",
+        "table"
+      ],
+      "active": true,
+      "id": "validation_efd38895-c1a2-4976-bbd9-9f94b6244fa9",
+      "createdAt": "2026-11-02T06:55:51.501Z",
+      "updatedAt": "2026-11-11T10:33:11.764Z"
+    }
+  }
+}

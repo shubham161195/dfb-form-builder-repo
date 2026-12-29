@@ -1,0 +1,90 @@
+{
+  "id": "form_89f19efa-292e-4250-b881-e0a2513c1e32",
+  "formId": "qa-name-mana-two-form",
+  "name": "QA name mana two",
+  "description": "",
+  "moduleUrl": "/admin/qa-name-mana-two",
+  "seo": {
+    "enabled": false,
+    "title": "",
+    "description": "",
+    "keywords": ""
+  },
+  "version": 1,
+  "status": "published",
+  "fields": [
+    {
+      "fieldId": "name",
+      "type": "text",
+      "label": "Name",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control"
+    }
+  ],
+  "createdBy": "1",
+  "updatedBy": "1",
+  "createdAt": "2026-11-02T16:02:03.109Z",
+  "updatedAt": "2026-11-02T16:02:03.283Z",
+  "publishedAt": "2026-11-02T16:02:03.283Z",
+  "inputTypesSnapshot": {
+    "text": {
+      "code": "text",
+      "label": "Text",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue"
+      ],
+      "active": true,
+      "id": "input_type_8af44ce9-e404-4db4-acb3-0f95d5278ca2",
+      "createdAt": "2026-11-02T06:55:32.196Z",
+      "updatedAt": "2026-11-02T06:55:32.196Z"
+    }
+  },
+  "validationRulesSnapshot": {
+    "required": {
+      "code": "required",
+      "label": "Required",
+      "dataType": "string",
+      "configSchema": {
+        "value": "boolean"
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "email",
+        "tel",
+        "url",
+        "password",
+        "search",
+        "number",
+        "range",
+        "date",
+        "time",
+        "datetime-local",
+        "month",
+        "week",
+        "color",
+        "select",
+        "cascading-select",
+        "radio",
+        "checkbox",
+        "file"
+      ],
+      "active": true,
+      "id": "validation_efd38895-c1a2-4976-bbd9-9f94b6244fa9",
+      "createdAt": "2026-11-02T06:55:51.501Z",
+      "updatedAt": "2026-11-02T06:55:51.501Z"
+    }
+  }
+}

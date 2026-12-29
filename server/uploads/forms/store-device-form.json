@@ -1,0 +1,287 @@
+{
+  "id": "form_7d8b7ee2-98df-4b74-a003-392235374e3a",
+  "formId": "store-device-form",
+  "name": "Device Management",
+  "description": "POS, kiosk, payment, and tablet devices placed in stores.",
+  "moduleUrl": "/admin/device-management",
+  "seo": {
+    "enabled": false,
+    "title": "",
+    "description": "",
+    "keywords": ""
+  },
+  "customCss": "",
+  "version": 1,
+  "status": "published",
+  "fields": [
+    {
+      "fieldId": "device-type",
+      "type": "select",
+      "label": "Device Type",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter device type",
+      "options": [
+        {
+          "label": "POS Terminal",
+          "value": "pos"
+        },
+        {
+          "label": "Kiosk",
+          "value": "kiosk"
+        },
+        {
+          "label": "Payment Device",
+          "value": "payment"
+        },
+        {
+          "label": "Cash Drawer",
+          "value": "cash-drawer"
+        },
+        {
+          "label": "Barcode Scanner",
+          "value": "barcode"
+        },
+        {
+          "label": "Tablet",
+          "value": "tablet"
+        }
+      ],
+      "showInList": true
+    },
+    {
+      "fieldId": "device-id",
+      "type": "text",
+      "label": "Device ID",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter device id",
+      "showInList": true
+    },
+    {
+      "fieldId": "serial-number",
+      "type": "text",
+      "label": "Serial Number",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter serial number",
+      "showInList": true
+    },
+    {
+      "fieldId": "model-name",
+      "type": "text",
+      "label": "Model",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter model",
+      "showInList": true
+    },
+    {
+      "fieldId": "device-status",
+      "type": "select",
+      "label": "Status",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter status",
+      "options": [
+        {
+          "label": "Active",
+          "value": "active"
+        },
+        {
+          "label": "Inactive",
+          "value": "inactive"
+        }
+      ],
+      "showInList": false
+    },
+    {
+      "fieldId": "store-name",
+      "type": "text",
+      "label": "Store",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter store",
+      "showInList": false
+    },
+    {
+      "fieldId": "install-date",
+      "type": "text",
+      "label": "Installation Date",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter installation date",
+      "showInList": false
+    },
+    {
+      "fieldId": "warranty-until",
+      "type": "text",
+      "label": "Warranty Until",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter warranty until",
+      "showInList": false
+    },
+    {
+      "fieldId": "ownership",
+      "type": "text",
+      "label": "Ownership",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter ownership",
+      "showInList": false
+    }
+  ],
+  "createdBy": "frd-setup",
+  "updatedBy": "frd-setup",
+  "createdAt": "2026-12-12T19:35:47.384Z",
+  "updatedAt": "2026-12-12T19:35:47.430Z",
+  "publishedAt": "2026-12-12T19:35:47.430Z",
+  "inputTypesSnapshot": {
+    "select": {
+      "code": "select",
+      "label": "Select",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_0c0f687f-1220-4dd8-983e-2121332ac3e1",
+      "createdAt": "2026-11-13T05:55:07.391Z",
+      "updatedAt": "2026-11-13T05:55:07.391Z"
+    },
+    "text": {
+      "code": "text",
+      "label": "Text",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_db19e52d-674b-499d-9e58-91815dbd43a1",
+      "createdAt": "2026-11-13T05:55:05.804Z",
+      "updatedAt": "2026-11-13T05:55:05.804Z"
+    }
+  },
+  "validationRulesSnapshot": {
+    "required": {
+      "code": "required",
+      "label": "Required",
+      "dataType": "string",
+      "configSchema": {
+        "value": "boolean"
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "email",
+        "tel",
+        "url",
+        "password",
+        "search",
+        "number",
+        "range",
+        "date",
+        "time",
+        "datetime-local",
+        "month",
+        "week",
+        "color",
+        "select",
+        "cascading-select",
+        "radio",
+        "checkbox",
+        "file",
+        "multiselect",
+        "multi-image",
+        "multi-file",
+        "table"
+      ],
+      "active": true,
+      "id": "validation_efd38895-c1a2-4976-bbd9-9f94b6244fa9",
+      "createdAt": "2026-11-02T06:55:51.501Z",
+      "updatedAt": "2026-11-11T10:33:11.764Z"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+
+enum DemoFormTestingStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("demo_form_testing_status_enum")
+}

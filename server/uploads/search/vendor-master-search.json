@@ -1,0 +1,4 @@
+{
+  "module": "vendor-master",
+  "searchFields": ["name", "description", "phone1", "phone2", "email", "addess", "note"]
+}

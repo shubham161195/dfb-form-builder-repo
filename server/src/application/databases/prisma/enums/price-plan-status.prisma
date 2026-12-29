@@ -1,0 +1,7 @@
+
+enum PricePlanStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("price_plan_status_enum")
+}

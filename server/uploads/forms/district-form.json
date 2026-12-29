@@ -1,0 +1,60 @@
+{
+  "formId": "manage-district-form",
+  "title": "District details",
+  "submitUrl": "/forms/manage-districts",
+  "className": "form-manage-district",
+  "fields": [
+    {
+      "name": "district_name",
+      "id": "manage-district-form-district-name",
+      "label": "District name",
+      "type": "text",
+      "placeholder": "Indore",
+      "validations": {
+        "required": true,
+        "minLength": 2,
+        "maxLength": 100,
+        "customErrorMessage": "State name is required"
+      }
+    },
+    {
+      "name": "state_id",
+      "id": "district-form-state",
+      "className": "field-state",
+      "inputClassName": "input-state",
+      "label": "State",
+      "type": "select",
+      "defaultValue": "",
+      "showInList": false,
+      "optionsSource": {
+        "url": "/states/active/list",
+        "labelKey": "state_name",
+        "valueKey": "id"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "name": "status",
+      "id": "manage-district-form-status",
+      "label": "Status",
+      "type": "select",
+      "defaultValue": "active",
+      "options": [
+        {
+          "label": "Active",
+          "value": "active"
+        },
+        {
+          "label": "Inactive",
+          "value": "inactive"
+        }
+      ],
+      "validations": {
+        "required": true,
+        "customErrorMessage": "Please select a status"
+      }
+    }
+  ]
+}

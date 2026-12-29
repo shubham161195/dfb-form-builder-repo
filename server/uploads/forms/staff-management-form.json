@@ -1,0 +1,271 @@
+{
+  "id": "form_2a4c0364-cc88-4ddc-80c6-9c92247f1888",
+  "formId": "staff-management-form",
+  "name": "Staff Management",
+  "description": "Staff member records with required module route.",
+  "moduleUrl": "/admin/staff-management",
+  "seo": {
+    "enabled": false,
+    "title": "",
+    "description": "",
+    "keywords": ""
+  },
+  "version": 1,
+  "status": "published",
+  "fields": [
+    {
+      "fieldId": "staff-name",
+      "type": "text",
+      "label": "Staff Name",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control"
+    },
+    {
+      "fieldId": "staff-mobile",
+      "type": "tel",
+      "label": "Mobile",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control"
+    },
+    {
+      "fieldId": "staff-gender",
+      "type": "radio",
+      "label": "Gender",
+      "required": false,
+      "validations": [],
+      "className": "form-control",
+      "options": [
+        {
+          "label": "Male",
+          "value": "male"
+        },
+        {
+          "label": "Female",
+          "value": "female"
+        },
+        {
+          "label": "Other",
+          "value": "other"
+        }
+      ]
+    },
+    {
+      "fieldId": "staff-image",
+      "type": "file",
+      "label": "Profile Image",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control"
+    },
+    {
+      "fieldId": "staff-city",
+      "type": "select",
+      "label": "City",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "options": [
+        {
+          "label": "Indore",
+          "value": "indore"
+        },
+        {
+          "label": "Ujjain",
+          "value": "ujjain"
+        },
+        {
+          "label": "Dewas",
+          "value": "dewas"
+        }
+      ]
+    },
+    {
+      "fieldId": "staff-condition",
+      "type": "checkbox",
+      "label": "Terms and Conditions",
+      "required": false,
+      "validations": [],
+      "className": "form-control"
+    }
+  ],
+  "createdBy": "1",
+  "updatedBy": "1",
+  "createdAt": "2026-10-28T08:54:24.915Z",
+  "updatedAt": "2026-10-28T08:54:59.760Z",
+  "publishedAt": "2026-10-28T08:54:59.760Z",
+  "inputTypesSnapshot": {
+    "text": {
+      "code": "text",
+      "label": "Text",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue"
+      ],
+      "active": true,
+      "id": "input_type_5d6644b9-6e80-4f01-9c16-fb0160ffc76a",
+      "createdAt": "2026-10-24T15:09:46.443Z",
+      "updatedAt": "2026-10-24T15:09:46.443Z"
+    },
+    "tel": {
+      "code": "tel",
+      "label": "Telephone",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "dirname",
+        "disabled",
+        "form",
+        "list",
+        "maxlength",
+        "minlength",
+        "name",
+        "pattern",
+        "placeholder",
+        "readonly",
+        "required",
+        "size",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_eca5b2f4-c90a-4cbf-bd87-fe0d768ce0d0",
+      "createdAt": "2026-10-24T15:09:48.057Z",
+      "updatedAt": "2026-10-24T15:09:48.057Z"
+    },
+    "radio": {
+      "code": "radio",
+      "label": "Radio",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options"
+      ],
+      "active": true,
+      "id": "input_type_6a292267-cc00-42da-92e2-9855c5184258",
+      "createdAt": "2026-10-24T15:09:46.543Z",
+      "updatedAt": "2026-10-24T15:09:46.543Z"
+    },
+    "file": {
+      "code": "file",
+      "label": "File Upload",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue"
+      ],
+      "active": true,
+      "id": "input_type_8c16bb14-f5f0-47b3-b0c1-887641f5b01e",
+      "createdAt": "2026-10-24T15:09:46.574Z",
+      "updatedAt": "2026-10-24T15:09:46.574Z"
+    },
+    "select": {
+      "code": "select",
+      "label": "Select",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options"
+      ],
+      "active": true,
+      "id": "input_type_e2ea9d9c-e797-49c6-a658-56c4f77099df",
+      "createdAt": "2026-10-24T15:09:46.605Z",
+      "updatedAt": "2026-10-24T15:09:46.605Z"
+    },
+    "checkbox": {
+      "code": "checkbox",
+      "label": "Checkbox",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options"
+      ],
+      "active": true,
+      "id": "input_type_b9f0faf6-c802-4f07-a38f-491720ccdee6",
+      "createdAt": "2026-10-24T15:09:46.637Z",
+      "updatedAt": "2026-10-24T15:09:46.637Z"
+    }
+  },
+  "validationRulesSnapshot": {
+    "required": {
+      "code": "required",
+      "label": "Required",
+      "dataType": "string",
+      "configSchema": {
+        "value": "boolean"
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "email",
+        "tel",
+        "url",
+        "password",
+        "search",
+        "number",
+        "range",
+        "date",
+        "time",
+        "datetime-local",
+        "month",
+        "week",
+        "color",
+        "select",
+        "cascading-select",
+        "radio",
+        "checkbox",
+        "file"
+      ],
+      "active": true,
+      "id": "validation_a4a2feba-c10c-44d7-8681-8241edf3c906",
+      "createdAt": "2026-10-24T15:10:36.853Z",
+      "updatedAt": "2026-10-26T04:37:25.733Z"
+    }
+  }
+}

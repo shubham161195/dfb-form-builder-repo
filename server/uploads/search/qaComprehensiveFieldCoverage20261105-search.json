@@ -1,0 +1,5 @@
+
+{
+  "module": "qaComprehensiveFieldCoverage20261105",
+  "searchFields": [&#34;fullName&#34;, &#34;contactMethod&#34;, &#34;fileUpload&#34;, &#34;themeColor&#34;, &#34;startDate&#34;, &#34;appointment&#34;, &#34;emailAddress&#34;, &#34;internalToken&#34;, &#34;billingMonth&#34;, &#34;accountPassword&#34;, &#34;searchTerm&#34;, &#34;telephone&#34;, &#34;preferredTime&#34;, &#34;website&#34;, &#34;reportingWeek&#34;]
+}

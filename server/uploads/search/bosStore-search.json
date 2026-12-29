@@ -1,0 +1,5 @@
+
+{
+  "module": "bosStore",
+  "searchFields": [&#34;storeName&#34;, &#34;storeId&#34;, &#34;deliveryEnabled&#34;, &#34;kioskEnabled&#34;, &#34;localVendor&#34;, &#34;stockAlert&#34;]
+}

@@ -1,0 +1,12 @@
+/// Permission Model
+/// Represents individual permission actions
+model Permission {
+  id        Int      @id @default(autoincrement())
+  key       String   @unique
+  label     String
+  createdAt Int @default(0) @map("created_at")
+  updatedAt Int @default(0) @map("updated_at")
+
+  @@index([key])
+  @@map("permissions")
+}

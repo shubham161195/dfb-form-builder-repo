@@ -1,0 +1,210 @@
+{
+  "id": "form_531260d5-5041-4382-acb9-765a0e8714f1",
+  "formId": "sales-insight-form",
+  "name": "Sales Performance and Analytics",
+  "description": "Store and product sales reports for the monthly mailer.",
+  "moduleUrl": "/admin/sales-performance",
+  "seo": {
+    "enabled": false,
+    "title": "",
+    "description": "",
+    "keywords": ""
+  },
+  "customCss": "",
+  "version": 1,
+  "status": "published",
+  "fields": [
+    {
+      "fieldId": "report-name",
+      "type": "text",
+      "label": "Report Name",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter report name",
+      "showInList": true
+    },
+    {
+      "fieldId": "store-name",
+      "type": "text",
+      "label": "Store",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter store",
+      "showInList": true
+    },
+    {
+      "fieldId": "product-name",
+      "type": "text",
+      "label": "Product",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter product",
+      "showInList": true
+    },
+    {
+      "fieldId": "period",
+      "type": "text",
+      "label": "Period",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter period",
+      "showInList": true
+    },
+    {
+      "fieldId": "sales-amount",
+      "type": "number",
+      "label": "Sales Amount",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "showInList": false
+    },
+    {
+      "fieldId": "mailer-note",
+      "type": "text",
+      "label": "Mailer Note",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter mailer note",
+      "showInList": false
+    }
+  ],
+  "createdBy": "frd-setup",
+  "updatedBy": "frd-setup",
+  "createdAt": "2026-12-12T19:35:47.459Z",
+  "updatedAt": "2026-12-12T19:35:47.495Z",
+  "publishedAt": "2026-12-12T19:35:47.496Z",
+  "inputTypesSnapshot": {
+    "text": {
+      "code": "text",
+      "label": "Text",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_db19e52d-674b-499d-9e58-91815dbd43a1",
+      "createdAt": "2026-11-13T05:55:05.804Z",
+      "updatedAt": "2026-11-13T05:55:05.804Z"
+    },
+    "number": {
+      "code": "number",
+      "label": "Number",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "disabled",
+        "form",
+        "list",
+        "max",
+        "min",
+        "name",
+        "placeholder",
+        "readonly",
+        "required",
+        "step",
+        "value",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_09fc90e3-03d0-4c42-99ad-afc2a14b71ff",
+      "createdAt": "2026-11-13T05:55:12.719Z",
+      "updatedAt": "2026-11-13T05:55:12.719Z"
+    }
+  },
+  "validationRulesSnapshot": {
+    "required": {
+      "code": "required",
+      "label": "Required",
+      "dataType": "string",
+      "configSchema": {
+        "value": "boolean"
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "email",
+        "tel",
+        "url",
+        "password",
+        "search",
+        "number",
+        "range",
+        "date",
+        "time",
+        "datetime-local",
+        "month",
+        "week",
+        "color",
+        "select",
+        "cascading-select",
+        "radio",
+        "checkbox",
+        "file",
+        "multiselect",
+        "multi-image",
+        "multi-file",
+        "table"
+      ],
+      "active": true,
+      "id": "validation_efd38895-c1a2-4976-bbd9-9f94b6244fa9",
+      "createdAt": "2026-11-02T06:55:51.501Z",
+      "updatedAt": "2026-11-11T10:33:11.764Z"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+
+{
+  "module": "storeMaster",
+  "searchFields": [&#34;storeType&#34;, &#34;storeName&#34;, &#34;storeOwnerName&#34;, &#34;blCode&#34;, &#34;email&#34;, &#34;phone&#34;, &#34;timeZone&#34;, &#34;storeFormat&#34;, &#34;openingTime&#34;, &#34;closingTime&#34;, &#34;gstNumber&#34;, &#34;fssaiNumber&#34;, &#34;fssaiDocument&#34;, &#34;pincode&#34;, &#34;state&#34;, &#34;district&#34;, &#34;city&#34;, &#34;address&#34;, &#34;pricingGroup&#34;, &#34;loyaltyEligibility&#34;, &#34;centralSupplier&#34;, &#34;localInventoryList&#34;, &#34;deactivationDocument&#34;]
+}

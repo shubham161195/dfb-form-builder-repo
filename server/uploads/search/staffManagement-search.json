@@ -1,0 +1,5 @@
+
+{
+  "module": "staffManagement",
+  "searchFields": [&#34;staffName&#34;, &#34;staffMobile&#34;, &#34;staffGender&#34;, &#34;staffImage&#34;, &#34;staffCity&#34;]
+}

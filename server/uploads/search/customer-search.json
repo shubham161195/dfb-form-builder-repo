@@ -1,0 +1,4 @@
+{
+  "module": "customer",
+  "searchFields": ["name", "mobile", "email", "remarks", "canNotify"]
+}

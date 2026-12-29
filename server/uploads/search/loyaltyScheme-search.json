@@ -1,0 +1,5 @@
+
+{
+  "module": "loyaltyScheme",
+  "searchFields": [&#34;customerName&#34;, &#34;tierName&#34;, &#34;email&#34;, &#34;phone&#34;, &#34;loyaltyNumber&#34;, &#34;offerName&#34;, &#34;city&#34;, &#34;startDate&#34;, &#34;endDate&#34;]
+}

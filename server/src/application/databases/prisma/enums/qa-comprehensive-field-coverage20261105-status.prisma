@@ -1,0 +1,7 @@
+
+enum QaComprehensiveFieldCoverage20261105Status {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("qa_comprehensive_field_coverage20261105_status_enum")
+}

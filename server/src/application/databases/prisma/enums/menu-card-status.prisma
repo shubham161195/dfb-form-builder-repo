@@ -1,0 +1,7 @@
+
+enum MenuCardStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("menu_card_status_enum")
+}

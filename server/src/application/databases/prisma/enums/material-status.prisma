@@ -1,0 +1,7 @@
+
+enum MaterialStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("material_status_enum")
+}

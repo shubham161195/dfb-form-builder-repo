@@ -1,0 +1,7 @@
+
+enum SkuStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("sku_status_enum")
+}

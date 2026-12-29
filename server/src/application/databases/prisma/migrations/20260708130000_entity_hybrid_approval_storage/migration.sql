@@ -1,0 +1,2 @@
+-- Hybrid approval columns were applied in 20260708095144_migration.
+-- Intentional no-op to keep migration history aligned.

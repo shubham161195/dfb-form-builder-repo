@@ -1,0 +1,20 @@
+.shell { min-height: 100dvh; display: grid; place-items: start center; padding: clamp(24px, 7vh, 72px) 20px; background: var(--bg-subtle); }
+.formCard { width: min(100%, 760px); box-shadow: var(--shadow-md); }
+.header { padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
+.header h1 { font-size: 28px; line-height: 1.2; overflow-wrap: anywhere; }
+.eyebrow { color: var(--accent); font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 8px; }
+.fields { display: grid; gap: 20px; }
+.field { min-width: 0; display: grid; gap: 7px; }
+.label { color: var(--text-h); font-weight: 600; }
+.control { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: var(--bg); }
+.control:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+.control[aria-invalid="true"] { border-color: var(--danger); }
+.fieldError, .formError { color: var(--danger); font-size: 14px; }
+.checkboxLabel, .radioList label { display: flex; gap: 10px; align-items: center; min-height: 34px; color: var(--text-h); }
+.checkboxLabel input, .radioList input { width: 18px; height: 18px; accent-color: var(--accent); }
+.radioList { display: grid; gap: 4px; }
+.state { width: min(100%, 560px); display: grid; justify-items: start; gap: 14px; }
+.state h1, .success h1 { font-size: 24px; }
+.success { width: min(100%, 560px); display: grid; justify-items: center; gap: 12px; text-align: center; padding-block: 48px; }
+.successMark { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--success-bg); color: var(--success); font-size: 24px; }
+@media (max-width: 520px) { .shell { padding: 20px 12px; } .formCard { padding: 18px; } .header h1 { font-size: 24px; } }

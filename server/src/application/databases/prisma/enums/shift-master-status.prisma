@@ -1,0 +1,7 @@
+
+enum ShiftMasterStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("shift_master_status_enum")
+}

@@ -1,0 +1,1305 @@
+{
+  "id": "form_b2aa1edc-b237-4ad2-a818-2c391ee85017",
+  "formId": "field-coverage-beta-form",
+  "name": "Field Coverage Beta",
+  "description": "Covers every input type, the required validations, and cascading State, District, and City fields.",
+  "moduleUrl": "/admin/field-coverage-beta",
+  "seo": {
+    "enabled": true,
+    "title": "Field Coverage Beta",
+    "description": "Manage Field Coverage Beta records.",
+    "keywords": "Field Coverage Beta"
+  },
+  "version": 1,
+  "status": "published",
+  "fields": [
+    {
+      "fieldId": "full_name",
+      "type": "text",
+      "label": "Full name",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Full name is required"
+        },
+        {
+          "type": "minlength",
+          "value": 2,
+          "message": "Enter at least 2 characters"
+        },
+        {
+          "type": "maxlength",
+          "value": 80,
+          "message": "Use 80 characters or fewer"
+        }
+      ],
+      "placeholder": "Enter full name"
+    },
+    {
+      "fieldId": "notes",
+      "type": "textarea",
+      "label": "Notes",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Notes are required"
+        },
+        {
+          "type": "maxlength",
+          "value": 500,
+          "message": "Use 500 characters or fewer"
+        }
+      ],
+      "placeholder": "Enter notes"
+    },
+    {
+      "fieldId": "email_address",
+      "type": "email",
+      "label": "Email",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Email is required"
+        },
+        {
+          "type": "email",
+          "value": true,
+          "message": "Enter a valid email"
+        },
+        {
+          "type": "maxlength",
+          "value": 120,
+          "message": "Use 120 characters or fewer"
+        }
+      ],
+      "placeholder": "name@example.com"
+    },
+    {
+      "fieldId": "secret",
+      "type": "password",
+      "label": "Password",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Password is required"
+        },
+        {
+          "type": "minlength",
+          "value": 8,
+          "message": "Use at least 8 characters"
+        },
+        {
+          "type": "maxlength",
+          "value": 64,
+          "message": "Use 64 characters or fewer"
+        }
+      ],
+      "placeholder": "Enter a password"
+    },
+    {
+      "fieldId": "phone",
+      "type": "tel",
+      "label": "Phone",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Phone is required"
+        },
+        {
+          "type": "phone",
+          "value": true,
+          "message": "Enter a valid phone"
+        },
+        {
+          "type": "mobile",
+          "value": true,
+          "message": "Enter a valid mobile number"
+        },
+        {
+          "type": "minlength",
+          "value": 10,
+          "message": "Use at least 10 digits"
+        },
+        {
+          "type": "maxlength",
+          "value": 15,
+          "message": "Use 15 digits or fewer"
+        }
+      ],
+      "placeholder": "10 digit mobile"
+    },
+    {
+      "fieldId": "website",
+      "type": "url",
+      "label": "Website",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Website is required"
+        },
+        {
+          "type": "url",
+          "value": true,
+          "message": "Enter a valid URL"
+        }
+      ],
+      "placeholder": "https://example.com"
+    },
+    {
+      "fieldId": "search_term",
+      "type": "search",
+      "label": "Search",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Search is required"
+        },
+        {
+          "type": "maxlength",
+          "value": 40,
+          "message": "Use 40 characters or fewer"
+        }
+      ],
+      "placeholder": "Search term"
+    },
+    {
+      "fieldId": "employee_code",
+      "type": "text",
+      "label": "Employee code",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Employee code is required"
+        },
+        {
+          "type": "pattern",
+          "value": "^[A-Za-z]{2}[0-9]{3}$",
+          "message": "Use two letters and three digits"
+        }
+      ],
+      "placeholder": "AB123"
+    },
+    {
+      "fieldId": "headcount",
+      "type": "number",
+      "label": "Headcount",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Headcount is required"
+        },
+        {
+          "type": "integer",
+          "value": true,
+          "message": "Enter a whole number"
+        },
+        {
+          "type": "min",
+          "value": 1,
+          "message": "Minimum is 1"
+        },
+        {
+          "type": "max",
+          "value": 100,
+          "message": "Maximum is 100"
+        }
+      ],
+      "placeholder": "1-100"
+    },
+    {
+      "fieldId": "rating",
+      "type": "range",
+      "label": "Rating",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Rating is required"
+        },
+        {
+          "type": "min",
+          "value": 0,
+          "message": "Minimum is 0"
+        },
+        {
+          "type": "max",
+          "value": 10,
+          "message": "Maximum is 10"
+        }
+      ]
+    },
+    {
+      "fieldId": "state_id",
+      "type": "select",
+      "label": "State",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "State is required"
+        }
+      ],
+      "optionsApiUrl": "/states/active/list"
+    },
+    {
+      "fieldId": "district_id",
+      "type": "cascading-select",
+      "label": "District",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "District is required"
+        }
+      ],
+      "parentFieldId": "state_id",
+      "optionsApiUrl": "/districts/active/list"
+    },
+    {
+      "fieldId": "city_id",
+      "type": "cascading-select",
+      "label": "City",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "City is required"
+        }
+      ],
+      "parentFieldId": "district_id",
+      "optionsApiUrl": "/cities/active/list"
+    },
+    {
+      "fieldId": "employment_type",
+      "type": "radio",
+      "label": "Employment type",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Employment type is required"
+        }
+      ],
+      "options": [
+        {
+          "label": "Full time",
+          "value": "full_time"
+        },
+        {
+          "label": "Part time",
+          "value": "part_time"
+        }
+      ]
+    },
+    {
+      "fieldId": "skills",
+      "type": "checkbox",
+      "label": "Skills",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Select at least one skill"
+        }
+      ],
+      "options": [
+        {
+          "label": "Service",
+          "value": "service"
+        },
+        {
+          "label": "Kitchen",
+          "value": "kitchen"
+        }
+      ]
+    },
+    {
+      "fieldId": "is_active_member",
+      "type": "checkbox",
+      "label": "Active member",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Active member is required"
+        }
+      ]
+    },
+    {
+      "fieldId": "notify_admin",
+      "type": "switch",
+      "label": "Notify admin",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Notify admin is required"
+        }
+      ]
+    },
+    {
+      "fieldId": "resume",
+      "type": "file",
+      "label": "Resume",
+      "required": false,
+      "validations": []
+    },
+    {
+      "fieldId": "start_date",
+      "type": "date",
+      "label": "Start date",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Start date is required"
+        }
+      ]
+    },
+    {
+      "fieldId": "start_time",
+      "type": "time",
+      "label": "Start time",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Start time is required"
+        }
+      ]
+    },
+    {
+      "fieldId": "appointment",
+      "type": "datetime-local",
+      "label": "Appointment",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Appointment is required"
+        }
+      ]
+    },
+    {
+      "fieldId": "birth_month",
+      "type": "month",
+      "label": "Birth month",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Birth month is required"
+        }
+      ]
+    },
+    {
+      "fieldId": "work_week",
+      "type": "week",
+      "label": "Work week",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Work week is required"
+        }
+      ]
+    },
+    {
+      "fieldId": "favorite_color",
+      "type": "color",
+      "label": "Favorite color",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "Color is required"
+        }
+      ]
+    },
+    {
+      "fieldId": "internal_code",
+      "type": "hidden",
+      "label": "Internal code",
+      "required": false,
+      "validations": []
+    },
+    {
+      "fieldId": "action_button",
+      "type": "button",
+      "label": "Action",
+      "required": false,
+      "validations": []
+    },
+    {
+      "fieldId": "reset_button",
+      "type": "reset",
+      "label": "Reset",
+      "required": false,
+      "validations": []
+    },
+    {
+      "fieldId": "submit_button",
+      "type": "submit",
+      "label": "Submit",
+      "required": false,
+      "validations": []
+    },
+    {
+      "fieldId": "image_button",
+      "type": "image",
+      "label": "Image action",
+      "required": false,
+      "validations": []
+    }
+  ],
+  "createdBy": "1",
+  "updatedBy": "1",
+  "createdAt": "2026-10-30T14:12:06.321Z",
+  "updatedAt": "2026-10-30T14:22:20.607Z",
+  "publishedAt": "2026-10-30T14:22:20.607Z",
+  "inputTypesSnapshot": {
+    "text": {
+      "code": "text",
+      "label": "Text",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue"
+      ],
+      "active": true,
+      "id": "input_type_5d6644b9-6e80-4f01-9c16-fb0160ffc76a",
+      "createdAt": "2026-10-24T15:09:46.443Z",
+      "updatedAt": "2026-10-24T15:09:46.443Z"
+    },
+    "textarea": {
+      "code": "textarea",
+      "label": "Textarea",
+      "description": "Textarea input",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue"
+      ],
+      "active": true,
+      "id": "input_type_94e3eb74-e30f-4338-8397-b410475a8187",
+      "createdAt": "2026-10-30T14:11:59.749Z",
+      "updatedAt": "2026-10-30T14:11:59.749Z"
+    },
+    "email": {
+      "code": "email",
+      "label": "Email",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "disabled",
+        "form",
+        "list",
+        "maxlength",
+        "minlength",
+        "multiple",
+        "name",
+        "pattern",
+        "placeholder",
+        "readonly",
+        "required",
+        "size",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_f71aa941-c4b2-42c9-916b-a68e34c24ae1",
+      "createdAt": "2026-10-24T15:09:46.984Z",
+      "updatedAt": "2026-10-24T15:09:46.984Z"
+    },
+    "password": {
+      "code": "password",
+      "label": "Password",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "disabled",
+        "form",
+        "maxlength",
+        "minlength",
+        "name",
+        "pattern",
+        "placeholder",
+        "readonly",
+        "required",
+        "size",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_da4b0dc2-8e4f-45d3-aef1-901d2e6a74b0",
+      "createdAt": "2026-10-24T15:09:47.437Z",
+      "updatedAt": "2026-10-24T15:09:47.437Z"
+    },
+    "tel": {
+      "code": "tel",
+      "label": "Telephone",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "dirname",
+        "disabled",
+        "form",
+        "list",
+        "maxlength",
+        "minlength",
+        "name",
+        "pattern",
+        "placeholder",
+        "readonly",
+        "required",
+        "size",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_eca5b2f4-c90a-4cbf-bd87-fe0d768ce0d0",
+      "createdAt": "2026-10-24T15:09:48.057Z",
+      "updatedAt": "2026-10-24T15:09:48.057Z"
+    },
+    "url": {
+      "code": "url",
+      "label": "URL",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "dirname",
+        "disabled",
+        "form",
+        "list",
+        "maxlength",
+        "minlength",
+        "name",
+        "pattern",
+        "placeholder",
+        "readonly",
+        "required",
+        "size",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_14b916ac-327f-4900-b666-4c48777e2977",
+      "createdAt": "2026-10-24T15:09:48.155Z",
+      "updatedAt": "2026-10-24T15:09:48.155Z"
+    },
+    "search": {
+      "code": "search",
+      "label": "Search",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "dirname",
+        "disabled",
+        "form",
+        "list",
+        "maxlength",
+        "minlength",
+        "name",
+        "pattern",
+        "placeholder",
+        "readonly",
+        "required",
+        "size",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_16e8a864-62ff-4873-b95e-17cd68895557",
+      "createdAt": "2026-10-24T15:09:47.825Z",
+      "updatedAt": "2026-10-24T15:09:47.825Z"
+    },
+    "number": {
+      "code": "number",
+      "label": "Number",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "disabled",
+        "form",
+        "list",
+        "max",
+        "min",
+        "name",
+        "placeholder",
+        "readonly",
+        "required",
+        "step",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_aee0a424-b590-4c5f-beb5-2408d4a6e59a",
+      "createdAt": "2026-10-24T15:09:47.263Z",
+      "updatedAt": "2026-10-24T15:09:47.263Z"
+    },
+    "range": {
+      "code": "range",
+      "label": "Range",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autofocus",
+        "disabled",
+        "form",
+        "list",
+        "max",
+        "min",
+        "name",
+        "step",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_2aa5f40c-9ddf-4559-af6f-fb8860735744",
+      "createdAt": "2026-10-24T15:09:47.679Z",
+      "updatedAt": "2026-10-24T15:09:47.679Z"
+    },
+    "select": {
+      "code": "select",
+      "label": "Select",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options"
+      ],
+      "active": true,
+      "id": "input_type_e2ea9d9c-e797-49c6-a658-56c4f77099df",
+      "createdAt": "2026-10-24T15:09:46.605Z",
+      "updatedAt": "2026-10-24T15:09:46.605Z"
+    },
+    "cascading-select": {
+      "code": "cascading-select",
+      "label": "Cascading Select",
+      "description": "",
+      "icon": "ޙ",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options"
+      ],
+      "active": true,
+      "id": "input_type_72f93e3f-c9bc-422e-a5d5-600bad1348a1",
+      "createdAt": "2026-10-24T15:11:37.192Z",
+      "updatedAt": "2026-10-24T15:11:54.126Z"
+    },
+    "radio": {
+      "code": "radio",
+      "label": "Radio",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options"
+      ],
+      "active": true,
+      "id": "input_type_6a292267-cc00-42da-92e2-9855c5184258",
+      "createdAt": "2026-10-24T15:09:46.543Z",
+      "updatedAt": "2026-10-24T15:09:46.543Z"
+    },
+    "checkbox": {
+      "code": "checkbox",
+      "label": "Checkbox",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options"
+      ],
+      "active": true,
+      "id": "input_type_b9f0faf6-c802-4f07-a38f-491720ccdee6",
+      "createdAt": "2026-10-24T15:09:46.637Z",
+      "updatedAt": "2026-10-24T15:09:46.637Z"
+    },
+    "switch": {
+      "code": "switch",
+      "label": "Switch",
+      "description": "Switch input",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue"
+      ],
+      "active": true,
+      "id": "input_type_7746bc62-bbb1-4214-8b2a-c30386021a74",
+      "createdAt": "2026-10-30T14:11:59.897Z",
+      "updatedAt": "2026-10-30T14:11:59.897Z"
+    },
+    "file": {
+      "code": "file",
+      "label": "File Upload",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue"
+      ],
+      "active": true,
+      "id": "input_type_8c16bb14-f5f0-47b3-b0c1-887641f5b01e",
+      "createdAt": "2026-10-24T15:09:46.574Z",
+      "updatedAt": "2026-10-24T15:09:46.574Z"
+    },
+    "date": {
+      "code": "date",
+      "label": "Date",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "disabled",
+        "form",
+        "list",
+        "max",
+        "min",
+        "name",
+        "readonly",
+        "required",
+        "step",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_f254f16a-581e-4578-9509-497f365866f3",
+      "createdAt": "2026-10-24T15:09:46.818Z",
+      "updatedAt": "2026-10-24T15:09:46.818Z"
+    },
+    "time": {
+      "code": "time",
+      "label": "Time",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "disabled",
+        "form",
+        "list",
+        "max",
+        "min",
+        "name",
+        "readonly",
+        "required",
+        "step",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_b621a42c-c126-4ed8-8fcb-e08fdb1d5e1f",
+      "createdAt": "2026-10-24T15:09:48.109Z",
+      "updatedAt": "2026-10-24T15:09:48.109Z"
+    },
+    "datetime-local": {
+      "code": "datetime-local",
+      "label": "Date & Time",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "disabled",
+        "form",
+        "list",
+        "max",
+        "min",
+        "name",
+        "readonly",
+        "required",
+        "step",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_11b2c163-f793-4ec9-aace-efb03d5d0bad",
+      "createdAt": "2026-10-24T15:09:46.888Z",
+      "updatedAt": "2026-10-24T15:09:46.888Z"
+    },
+    "month": {
+      "code": "month",
+      "label": "Month",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "disabled",
+        "form",
+        "list",
+        "max",
+        "min",
+        "name",
+        "readonly",
+        "required",
+        "step",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_29c17d0d-6cfc-4a39-8e18-142a94890b08",
+      "createdAt": "2026-10-24T15:09:47.156Z",
+      "updatedAt": "2026-10-24T15:09:47.156Z"
+    },
+    "week": {
+      "code": "week",
+      "label": "Week",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "disabled",
+        "form",
+        "list",
+        "max",
+        "min",
+        "name",
+        "readonly",
+        "required",
+        "step",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_e4f9cb0b-8362-4cd3-bee6-d04bcfb65375",
+      "createdAt": "2026-10-24T15:09:48.200Z",
+      "updatedAt": "2026-10-24T15:09:48.200Z"
+    },
+    "color": {
+      "code": "color",
+      "label": "Color",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "colorspace",
+        "alpha",
+        "disabled",
+        "form",
+        "list",
+        "name",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_c5c2e54a-de1a-4510-8170-5537df5dd352",
+      "createdAt": "2026-10-24T15:09:46.779Z",
+      "updatedAt": "2026-10-24T15:09:46.779Z"
+    },
+    "hidden": {
+      "code": "hidden",
+      "label": "Hidden",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "disabled",
+        "form",
+        "name",
+        "type",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_ad6ef340-2a44-4551-b7bf-8f24eb3bfcfa",
+      "createdAt": "2026-10-24T15:09:47.082Z",
+      "updatedAt": "2026-10-24T15:09:47.082Z"
+    },
+    "button": {
+      "code": "button",
+      "label": "Button",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autofocus",
+        "disabled",
+        "form",
+        "name",
+        "popovertarget",
+        "popovertargetaction",
+        "type",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_53a0b9f1-2192-4945-8168-1ac546c4b594",
+      "createdAt": "2026-10-24T15:09:46.702Z",
+      "updatedAt": "2026-10-24T15:09:46.702Z"
+    },
+    "reset": {
+      "code": "reset",
+      "label": "Reset",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autofocus",
+        "disabled",
+        "form",
+        "name",
+        "type",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_ab779966-d153-4907-a92d-2efda6528d9a",
+      "createdAt": "2026-10-24T15:09:47.735Z",
+      "updatedAt": "2026-10-24T15:09:47.735Z"
+    },
+    "submit": {
+      "code": "submit",
+      "label": "Submit",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autofocus",
+        "disabled",
+        "form",
+        "formaction",
+        "formenctype",
+        "formmethod",
+        "formnovalidate",
+        "formtarget",
+        "name",
+        "type",
+        "value"
+      ],
+      "active": true,
+      "id": "input_type_95a93953-f1a9-4741-956a-e3d7936e8fa0",
+      "createdAt": "2026-10-24T15:09:48.007Z",
+      "updatedAt": "2026-10-24T15:09:48.007Z"
+    },
+    "image": {
+      "code": "image",
+      "label": "Image Button",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "alt",
+        "autofocus",
+        "disabled",
+        "form",
+        "formaction",
+        "formenctype",
+        "formmethod",
+        "formnovalidate",
+        "formtarget",
+        "height",
+        "name",
+        "src",
+        "type",
+        "width"
+      ],
+      "active": true,
+      "id": "input_type_c92f4dda-13cb-468c-9ca9-b7cc037ae2cd",
+      "createdAt": "2026-10-24T15:09:47.027Z",
+      "updatedAt": "2026-10-28T09:12:16.018Z"
+    }
+  },
+  "validationRulesSnapshot": {
+    "required": {
+      "code": "required",
+      "label": "Required",
+      "dataType": "string",
+      "configSchema": {
+        "value": "boolean"
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "email",
+        "tel",
+        "url",
+        "password",
+        "search",
+        "number",
+        "range",
+        "date",
+        "time",
+        "datetime-local",
+        "month",
+        "week",
+        "color",
+        "select",
+        "cascading-select",
+        "radio",
+        "checkbox",
+        "file",
+        "textarea",
+        "switch"
+      ],
+      "active": true,
+      "id": "validation_a4a2feba-c10c-44d7-8681-8241edf3c906",
+      "createdAt": "2026-10-24T15:10:36.853Z",
+      "updatedAt": "2026-10-30T14:12:04.319Z"
+    },
+    "minlength": {
+      "code": "minlength",
+      "label": "Minimum Length",
+      "dataType": "number",
+      "configSchema": {
+        "value": {
+          "type": "number",
+          "required": true
+        }
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "search",
+        "email",
+        "password",
+        "tel",
+        "url"
+      ],
+      "active": true,
+      "id": "validation_8758e6e1-97f5-49dc-8bda-98b1f91d07c4",
+      "createdAt": "2026-10-24T15:10:36.764Z",
+      "updatedAt": "2026-10-24T19:26:31.678Z"
+    },
+    "maxlength": {
+      "code": "maxlength",
+      "label": "Maximum Length",
+      "dataType": "number",
+      "configSchema": {
+        "value": {
+          "type": "number",
+          "required": true
+        }
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "search",
+        "email",
+        "password",
+        "tel",
+        "url",
+        "textarea"
+      ],
+      "active": true,
+      "id": "validation_c7422197-7efd-4071-9f7e-d9470c23b168",
+      "createdAt": "2026-10-24T15:10:36.710Z",
+      "updatedAt": "2026-10-30T14:12:04.403Z"
+    },
+    "email": {
+      "code": "email",
+      "label": "Email",
+      "dataType": "string",
+      "configSchema": {},
+      "message": "Enter a valid email address",
+      "applicableInputTypes": [
+        "email",
+        "text"
+      ],
+      "active": true,
+      "id": "validation_af2ad032-490f-4edb-abac-95bd1493bdde",
+      "createdAt": "2026-10-26T04:37:25.178Z",
+      "updatedAt": "2026-10-26T04:37:25.178Z"
+    },
+    "phone": {
+      "code": "phone",
+      "label": "Phone",
+      "dataType": "string",
+      "configSchema": {},
+      "message": "Enter a 10-digit phone number",
+      "applicableInputTypes": [
+        "tel",
+        "text"
+      ],
+      "active": true,
+      "id": "validation_dac1f8f0-09df-4b76-9406-c5e5155b22dd",
+      "createdAt": "2026-10-26T04:37:25.424Z",
+      "updatedAt": "2026-10-26T04:37:25.424Z"
+    },
+    "mobile": {
+      "code": "mobile",
+      "label": "Mobile",
+      "dataType": "string",
+      "configSchema": {},
+      "message": "Enter a valid mobile number",
+      "applicableInputTypes": [
+        "tel",
+        "text"
+      ],
+      "active": true,
+      "id": "validation_fb23315a-a45e-4d56-8de0-a27d94322893",
+      "createdAt": "2026-10-30T14:11:59.971Z",
+      "updatedAt": "2026-10-30T14:11:59.971Z"
+    },
+    "url": {
+      "code": "url",
+      "label": "URL",
+      "dataType": "string",
+      "configSchema": {},
+      "message": "Enter a valid URL",
+      "applicableInputTypes": [
+        "url",
+        "text"
+      ],
+      "active": true,
+      "id": "validation_bbae0ef7-8b28-438d-b5a1-b59ff785a219",
+      "createdAt": "2026-10-26T04:37:25.353Z",
+      "updatedAt": "2026-10-26T04:37:25.353Z"
+    },
+    "pattern": {
+      "code": "pattern",
+      "label": "Pattern",
+      "dataType": "string",
+      "configSchema": {
+        "value": {
+          "type": "string",
+          "required": true
+        }
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "search",
+        "email",
+        "password",
+        "tel",
+        "url",
+        "cascading-select"
+      ],
+      "active": true,
+      "id": "validation_8586ff8b-7c5e-4545-b482-e5b2ec9e829a",
+      "createdAt": "2026-10-24T15:10:36.801Z",
+      "updatedAt": "2026-10-24T19:27:08.072Z"
+    },
+    "integer": {
+      "code": "integer",
+      "label": "Integer",
+      "dataType": "number",
+      "configSchema": {},
+      "message": "Enter a whole number",
+      "applicableInputTypes": [
+        "number",
+        "range"
+      ],
+      "active": true,
+      "id": "validation_281645d8-1369-4cad-a210-869d9fcf7d25",
+      "createdAt": "2026-10-26T04:37:25.515Z",
+      "updatedAt": "2026-10-26T04:37:25.515Z"
+    },
+    "min": {
+      "code": "min",
+      "label": "Minimum",
+      "dataType": "number",
+      "configSchema": {
+        "value": {
+          "type": "number",
+          "required": true
+        }
+      },
+      "message": "Value is below the minimum",
+      "applicableInputTypes": [
+        "number",
+        "range"
+      ],
+      "active": true,
+      "id": "validation_563403f4-09f8-432e-9c16-aaa6279086de",
+      "createdAt": "2026-10-26T04:37:25.579Z",
+      "updatedAt": "2026-10-26T04:37:25.579Z"
+    },
+    "max": {
+      "code": "max",
+      "label": "Maximum",
+      "dataType": "number",
+      "configSchema": {
+        "value": {
+          "type": "number",
+          "required": true
+        }
+      },
+      "message": "Value is above the maximum",
+      "applicableInputTypes": [
+        "number",
+        "range"
+      ],
+      "active": true,
+      "id": "validation_8de28acc-b5be-4e48-bc65-719950aefe1b",
+      "createdAt": "2026-10-26T04:37:25.647Z",
+      "updatedAt": "2026-10-26T04:37:25.647Z"
+    }
+  }
+}

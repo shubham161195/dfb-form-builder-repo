@@ -1,0 +1,18 @@
+
+/// Login History Model
+/// Append-only audit log of user login attempts (success and failure)
+model LoginHistory {
+  id          Int         @id @default(autoincrement())
+  userId      Int?        @map("user_id")
+  loginTime   Int    @map("login_time")
+  status      String
+  loginDevice String?     @map("login_device")
+
+  // Relations
+  user UserMaster? @relation("user_login_history", fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([userId])
+  @@index([loginTime])
+  @@index([status])
+  @@map("login_history")
+}

@@ -1,0 +1,793 @@
+{
+  "id": "form_4d8d71a0-faec-441d-ba4d-9b10c7656dbd",
+  "formId": "store-master-form",
+  "name": "Store Master",
+  "description": "Head Office store master for RO and independent BeCafe stores. Every field is required.",
+  "moduleUrl": "/admin/store-master",
+  "seo": {
+    "enabled": false,
+    "title": "",
+    "description": "",
+    "keywords": ""
+  },
+  "customCss": "",
+  "version": 7,
+  "status": "published",
+  "fields": [
+    {
+      "fieldId": "store-type",
+      "type": "select",
+      "label": "Store Type",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Select store type",
+      "options": [
+        {
+          "label": "RO Store",
+          "value": "ro-store"
+        },
+        {
+          "label": "Independent Store",
+          "value": "independent-store"
+        }
+      ]
+    },
+    {
+      "fieldId": "store-id",
+      "type": "text",
+      "label": "Store ID",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter store ID"
+    },
+    {
+      "fieldId": "store-name",
+      "type": "text",
+      "label": "Store Name",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter store name"
+    },
+    {
+      "fieldId": "store-owner-name",
+      "type": "text",
+      "label": "Store Owner Name",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter store owner name"
+    },
+    {
+      "fieldId": "bl-code",
+      "type": "text",
+      "label": "BL Code",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter BL code"
+    },
+    {
+      "fieldId": "email",
+      "type": "email",
+      "label": "Email",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        },
+        {
+          "type": "email",
+          "value": false,
+          "message": "Enter a valid email address",
+          "customMessage": "Enter a valid email address"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "name@example.com"
+    },
+    {
+      "fieldId": "phone",
+      "type": "tel",
+      "label": "Phone",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        },
+        {
+          "type": "phone",
+          "value": false,
+          "message": "Enter a 10-digit phone number",
+          "customMessage": "Enter a 10-digit phone number"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter 10-digit phone number"
+    },
+    {
+      "fieldId": "time-zone",
+      "type": "select",
+      "label": "Time Zone",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Select time zone",
+      "options": [
+        {
+          "label": "Asia/Kolkata",
+          "value": "Asia/Kolkata"
+        }
+      ]
+    },
+    {
+      "fieldId": "store-format",
+      "type": "select",
+      "label": "Store Format",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Select store format",
+      "options": [
+        {
+          "label": "Cafe",
+          "value": "cafe"
+        },
+        {
+          "label": "Kiosk",
+          "value": "kiosk"
+        },
+        {
+          "label": "Drive Thru",
+          "value": "drive-thru"
+        }
+      ]
+    },
+    {
+      "fieldId": "opening-time",
+      "type": "time",
+      "label": "Opening Time",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control"
+    },
+    {
+      "fieldId": "closing-time",
+      "type": "time",
+      "label": "Closing Time",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control"
+    },
+    {
+      "fieldId": "gst-number",
+      "type": "text",
+      "label": "GST Number",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter GST number"
+    },
+    {
+      "fieldId": "fssai-number",
+      "type": "text",
+      "label": "FSSAI Number",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter FSSAI number"
+    },
+    {
+      "fieldId": "fssai-document",
+      "type": "file",
+      "label": "FSSAI License",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control"
+    },
+    {
+      "fieldId": "compliance-documents",
+      "type": "multi-file",
+      "label": "Compliance Documents",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control"
+    },
+    {
+      "fieldId": "pincode",
+      "type": "text",
+      "label": "Pincode",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter 6-digit pincode"
+    },
+    {
+      "fieldId": "country_id",
+      "type": "select",
+      "label": "Country",
+      "required": false,
+      "validations": [],
+      "optionsLabelKey": "country_name",
+      "optionsValueKey": "country_id",
+      "optionsApiUrl": "https://bsapippd.business-standard.com/common/country",
+      "optionsApiExternal": true,
+      "className": "form-control"
+    },
+    {
+      "fieldId": "state_id",
+      "type": "cascading-select",
+      "label": "State",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "parentFieldId": "country_id",
+      "optionsLabelKey": "state_name",
+      "optionsValueKey": "id",
+      "optionsApiUrl": "/states/active/list",
+      "className": "form-control",
+      "placeholder": "Enter state"
+    },
+    {
+      "fieldId": "district_id",
+      "type": "cascading-select",
+      "label": "District",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "parentFieldId": "state_id",
+      "optionsLabelKey": "district_name",
+      "optionsValueKey": "id",
+      "optionsApiUrl": "/districts/active/list",
+      "className": "form-control",
+      "placeholder": "Enter district"
+    },
+    {
+      "fieldId": "city_id",
+      "type": "cascading-select",
+      "label": "City",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "parentFieldId": "district_id",
+      "optionsLabelKey": "name",
+      "optionsValueKey": "id",
+      "optionsApiUrl": "/cities/active/list",
+      "className": "form-control",
+      "placeholder": "Enter city"
+    },
+    {
+      "fieldId": "address",
+      "type": "text",
+      "label": "Address",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter address"
+    },
+    {
+      "fieldId": "pricing-group",
+      "type": "text",
+      "label": "Pricing Group",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter pricing group"
+    },
+    {
+      "fieldId": "loyalty-eligibility",
+      "type": "select",
+      "label": "Loyalty Eligibility",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Select loyalty eligibility",
+      "options": [
+        {
+          "label": "Eligible",
+          "value": "eligible"
+        },
+        {
+          "label": "Not Eligible",
+          "value": "not-eligible"
+        }
+      ]
+    },
+    {
+      "fieldId": "allowed-devices",
+      "type": "multiselect",
+      "label": "Allowed Devices",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Select allowed devices",
+      "options": [
+        {
+          "label": "POS Terminal",
+          "value": "pos-terminal"
+        },
+        {
+          "label": "Kiosk",
+          "value": "kiosk"
+        },
+        {
+          "label": "Payment Device",
+          "value": "payment-device"
+        },
+        {
+          "label": "Cash Drawer",
+          "value": "cash-drawer"
+        },
+        {
+          "label": "Barcode Scanner",
+          "value": "barcode-scanner"
+        },
+        {
+          "label": "Handheld Tablet",
+          "value": "handheld-tablet"
+        }
+      ]
+    },
+    {
+      "fieldId": "central-supplier",
+      "type": "text",
+      "label": "Central Supplier",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter central supplier"
+    },
+    {
+      "fieldId": "local-inventory-list",
+      "type": "text",
+      "label": "Local Inventory List",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control",
+      "placeholder": "Enter local inventory items"
+    },
+    {
+      "fieldId": "deactivation-document",
+      "type": "file",
+      "label": "Deactivation Clearance Document",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control"
+    }
+  ],
+  "createdBy": "1",
+  "updatedBy": "1",
+  "createdAt": "2026-12-12T18:36:09.376Z",
+  "updatedAt": "2026-12-15T09:03:53.012Z",
+  "publishedAt": "2026-12-15T09:03:53.072Z",
+  "inputTypesSnapshot": {
+    "select": {
+      "code": "select",
+      "label": "Select",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_0c0f687f-1220-4dd8-983e-2121332ac3e1",
+      "createdAt": "2026-11-13T05:55:07.391Z",
+      "updatedAt": "2026-11-13T05:55:07.391Z"
+    },
+    "text": {
+      "code": "text",
+      "label": "Text",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_db19e52d-674b-499d-9e58-91815dbd43a1",
+      "createdAt": "2026-11-13T05:55:05.804Z",
+      "updatedAt": "2026-11-13T05:55:05.804Z"
+    },
+    "email": {
+      "code": "email",
+      "label": "Email",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "disabled",
+        "form",
+        "list",
+        "maxlength",
+        "minlength",
+        "multiple",
+        "name",
+        "pattern",
+        "placeholder",
+        "readonly",
+        "required",
+        "size",
+        "value",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_a529e63f-e1b7-4c32-8b62-50e644c7ac93",
+      "createdAt": "2026-11-13T05:55:10.570Z",
+      "updatedAt": "2026-11-13T05:55:10.570Z"
+    },
+    "tel": {
+      "code": "tel",
+      "label": "Telephone",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "dirname",
+        "disabled",
+        "form",
+        "list",
+        "maxlength",
+        "minlength",
+        "name",
+        "pattern",
+        "placeholder",
+        "readonly",
+        "required",
+        "size",
+        "value",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_20703733-652e-4a3a-988f-3ad72bd3aba1",
+      "createdAt": "2026-11-13T05:55:15.941Z",
+      "updatedAt": "2026-11-13T05:55:15.941Z"
+    },
+    "time": {
+      "code": "time",
+      "label": "Time",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "className",
+        "defaultValue",
+        "autocomplete",
+        "autofocus",
+        "disabled",
+        "form",
+        "list",
+        "max",
+        "min",
+        "name",
+        "readonly",
+        "required",
+        "step",
+        "value",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_b005b649-7827-4c78-94c9-22b98b4882d9",
+      "createdAt": "2026-11-13T05:55:16.467Z",
+      "updatedAt": "2026-11-13T05:55:16.467Z"
+    },
+    "file": {
+      "code": "file",
+      "label": "File Upload",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_08667fba-97e1-419f-b589-6aa9909aeaf0",
+      "createdAt": "2026-11-13T05:55:06.857Z",
+      "updatedAt": "2026-11-13T05:55:06.857Z"
+    },
+    "multi-file": {
+      "code": "multi-file",
+      "label": "Multi file upload",
+      "description": "Upload more than one file",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_2b0c6f90-d9bd-4168-b494-24915e5e787b",
+      "createdAt": "2026-11-13T05:55:04.757Z",
+      "updatedAt": "2026-11-13T05:55:04.757Z"
+    },
+    "cascading-select": {
+      "code": "cascading-select",
+      "label": "Cascading Select",
+      "description": "",
+      "icon": "ޙ",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_264d1977-9a5c-4fc5-92e3-9e2d384f54c9",
+      "createdAt": "2026-11-13T05:55:18.051Z",
+      "updatedAt": "2026-11-13T05:55:18.051Z"
+    },
+    "multiselect": {
+      "code": "multiselect",
+      "label": "Multiselect",
+      "description": "Choose more than one option",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue",
+        "options",
+        "showInList"
+      ],
+      "active": true,
+      "id": "input_type_980028ba-62f7-4537-896d-c1991b19c53d",
+      "createdAt": "2026-11-13T05:55:05.282Z",
+      "updatedAt": "2026-11-13T05:55:05.282Z"
+    }
+  },
+  "validationRulesSnapshot": {
+    "required": {
+      "code": "required",
+      "label": "Required",
+      "dataType": "string",
+      "configSchema": {
+        "value": "boolean"
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "email",
+        "tel",
+        "url",
+        "password",
+        "search",
+        "number",
+        "range",
+        "date",
+        "time",
+        "datetime-local",
+        "month",
+        "week",
+        "color",
+        "select",
+        "cascading-select",
+        "radio",
+        "checkbox",
+        "file",
+        "multiselect",
+        "multi-image",
+        "multi-file",
+        "table"
+      ],
+      "active": true,
+      "id": "validation_efd38895-c1a2-4976-bbd9-9f94b6244fa9",
+      "createdAt": "2026-11-02T06:55:51.501Z",
+      "updatedAt": "2026-11-11T10:33:11.764Z"
+    },
+    "email": {
+      "code": "email",
+      "label": "Email",
+      "dataType": "string",
+      "configSchema": {},
+      "message": "Enter a valid email address",
+      "applicableInputTypes": [
+        "email",
+        "text"
+      ],
+      "active": true,
+      "id": "validation_4406c915-720b-4ff9-b9af-8e749fb35004",
+      "createdAt": "2026-11-02T06:55:54.638Z",
+      "updatedAt": "2026-11-02T06:55:54.638Z"
+    },
+    "phone": {
+      "code": "phone",
+      "label": "Phone",
+      "dataType": "string",
+      "configSchema": {},
+      "message": "Enter a 10-digit phone number",
+      "applicableInputTypes": [
+        "tel",
+        "text"
+      ],
+      "active": true,
+      "id": "validation_2af8055e-95c0-4a2f-9f15-7949bf2e02b9",
+      "createdAt": "2026-11-02T06:55:53.594Z",
+      "updatedAt": "2026-11-02T06:55:53.594Z"
+    }
+  }
+}

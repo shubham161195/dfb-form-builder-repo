@@ -1,0 +1,7 @@
+
+enum SalesInsightStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("sales_insight_status_enum")
+}

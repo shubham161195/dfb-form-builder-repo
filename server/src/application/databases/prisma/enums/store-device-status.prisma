@@ -1,0 +1,7 @@
+
+enum StoreDeviceStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("store_device_status_enum")
+}

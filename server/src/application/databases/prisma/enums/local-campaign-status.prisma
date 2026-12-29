@@ -1,0 +1,7 @@
+
+enum LocalCampaignStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("local_campaign_status_enum")
+}

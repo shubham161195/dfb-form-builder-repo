@@ -1,0 +1,5 @@
+
+{
+  "module": "qaFieldCoverageOne",
+  "searchFields": [&#34;fullName&#34;, &#34;contactEmail&#34;, &#34;accessPassword&#34;, &#34;contactPhone&#34;, &#34;website&#34;, &#34;recordSearch&#34;, &#34;startDate&#34;, &#34;startTime&#34;, &#34;startDatetime&#34;, &#34;reportMonth&#34;, &#34;weekStart&#34;, &#34;favoriteColor&#34;, &#34;attachment&#34;, &#34;category&#34;, &#34;internalNote&#34;]
+}

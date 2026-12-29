@@ -1,0 +1,5 @@
+
+{
+  "module": "storeDevice",
+  "searchFields": [&#34;deviceType&#34;, &#34;deviceId&#34;, &#34;serialNumber&#34;, &#34;modelName&#34;, &#34;deviceStatus&#34;, &#34;storeName&#34;, &#34;installDate&#34;, &#34;warrantyUntil&#34;, &#34;ownership&#34;]
+}

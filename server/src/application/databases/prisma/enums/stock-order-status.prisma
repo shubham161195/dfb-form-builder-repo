@@ -1,0 +1,7 @@
+
+enum StockOrderStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("stock_order_status_enum")
+}

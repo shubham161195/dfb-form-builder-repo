@@ -1,0 +1,7 @@
+
+enum CafeRecipeStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("cafe_recipe_status_enum")
+}

@@ -1,0 +1,7 @@
+
+enum OpsReportStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("ops_report_status_enum")
+}

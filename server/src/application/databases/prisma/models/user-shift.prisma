@@ -1,0 +1,19 @@
+/// User Shift History Model
+/// Append-only history of user primary-shift assignments (duplicates allowed)
+model UserShift {
+  id        Int      @id @default(autoincrement())
+  userId    Int      @map("user_id")
+  shiftId   Int      @map("shift_id")
+  createdBy Int?     @map("created_by")
+  updatedBy Int?     @map("updated_by")
+  createdAt Int @default(0) @map("created_at")
+  updatedAt Int @default(0) @map("updated_at")
+
+  // Relations
+  user  UserMaster  @relation("user_shifts", fields: [userId], references: [id], onDelete: Cascade)
+  shift ShiftMaster @relation("shift_users", fields: [shiftId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([shiftId])
+  @@map("user_shifts")
+}

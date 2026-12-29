@@ -1,0 +1,7 @@
+
+enum LoyaltySchemeStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("loyalty_scheme_status_enum")
+}

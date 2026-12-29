@@ -1,0 +1,21 @@
+/// Vendor–Material junction
+/// Many-to-many relation between vendors and materials
+model VendorMaterial {
+  id         Int @id @default(autoincrement())
+  vendorId   Int @map("vendor_id")
+  materialId Int @map("material_id")
+  createdBy  Int? @map("created_by")
+  updatedBy  Int? @map("updated_by")
+  createdAt  Int @default(0) @map("created_at")
+  updatedAt  Int @default(0) @map("updated_at")
+
+  vendor   VendorMaster @relation("vendor_materials", fields: [vendorId], references: [id], onDelete: Cascade)
+  material Material     @relation("material_vendors", fields: [materialId], references: [id], onDelete: Cascade)
+
+  branchVendorMaterials BranchVendorMaterial[] @relation("vendor_material_branches")
+
+  @@unique([vendorId, materialId])
+  @@index([vendorId])
+  @@index([materialId])
+  @@map("vendor_materials")
+}

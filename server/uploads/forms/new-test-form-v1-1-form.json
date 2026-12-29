@@ -1,0 +1,92 @@
+{
+  "id": "form_696395db-5568-49de-9342-64240e59ee0f",
+  "formId": "new-test-form-v1-1-form",
+  "name": "New Test form V1.1",
+  "description": "",
+  "moduleUrl": "/admin/new-testing-version1",
+  "seo": {
+    "enabled": false,
+    "title": "",
+    "description": "",
+    "keywords": ""
+  },
+  "version": 1,
+  "status": "published",
+  "fields": [
+    {
+      "fieldId": "name",
+      "type": "text",
+      "label": "Name",
+      "required": true,
+      "validations": [
+        {
+          "type": "required",
+          "value": true,
+          "message": "This field is required",
+          "customMessage": "This field is required"
+        }
+      ],
+      "className": "form-control"
+    }
+  ],
+  "createdBy": "1",
+  "updatedBy": "1",
+  "createdAt": "2026-11-01T17:13:03.047Z",
+  "updatedAt": "2026-11-01T17:13:03.202Z",
+  "publishedAt": "2026-11-01T17:13:03.202Z",
+  "inputTypesSnapshot": {
+    "text": {
+      "code": "text",
+      "label": "Text",
+      "description": "Testing",
+      "icon": "",
+      "supportedAttributes": [
+        "placeholder",
+        "className",
+        "defaultValue"
+      ],
+      "active": true,
+      "id": "input_type_5d6644b9-6e80-4f01-9c16-fb0160ffc76a",
+      "createdAt": "2026-10-24T15:09:46.443Z",
+      "updatedAt": "2026-10-24T15:09:46.443Z"
+    }
+  },
+  "validationRulesSnapshot": {
+    "required": {
+      "code": "required",
+      "label": "Required",
+      "dataType": "string",
+      "configSchema": {
+        "value": "boolean"
+      },
+      "message": "This field is required",
+      "applicableInputTypes": [
+        "text",
+        "email",
+        "tel",
+        "url",
+        "password",
+        "search",
+        "number",
+        "range",
+        "date",
+        "time",
+        "datetime-local",
+        "month",
+        "week",
+        "color",
+        "select",
+        "cascading-select",
+        "radio",
+        "checkbox",
+        "file",
+        "textarea",
+        "switch"
+      ],
+      "active": true,
+      "id": "validation_a4a2feba-c10c-44d7-8681-8241edf3c906",
+      "createdAt": "2026-10-24T15:10:36.853Z",
+      "updatedAt": "2026-10-30T14:12:04.319Z"
+    }
+  }
+}

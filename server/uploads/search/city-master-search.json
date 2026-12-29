@@ -1,0 +1,4 @@
+{
+  "module": "city-master",
+  "searchFields": ["name"]
+}

@@ -1,0 +1,38 @@
+.item {
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.itemHeader {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.itemHeader > :first-child {
+  flex: 1;
+}
+
+.variations {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+}
+
+.variationRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.variationName {
+  flex: 1;
+}
+
+.variationPrice {
+  width: 6rem;
+}

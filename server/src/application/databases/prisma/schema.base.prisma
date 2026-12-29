@@ -1,0 +1,24 @@
+// This is your Prisma base schema file.
+// It contains only datasource/generator definitions.
+// Enum definitions are stored in `src/application/databases/prisma/enums/*.prisma`
+// Model definitions are stored in `src/application/databases/prisma/models/*.prisma`
+// These are merged into `schema.prisma` by `build-schema.ts`.
+//
+// Do not use this file directly with Prisma CLI commands.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ============================================================================
+// ENUMS
+// ============================================================================
+
+// ============================================================================
+// MODELS
+// ============================================================================

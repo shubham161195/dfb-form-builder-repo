@@ -1,0 +1,19 @@
+/// Branch–VendorMaterial junction
+/// Many-to-many relation between branches and vendor_materials rows
+model BranchVendorMaterial {
+  id               Int @id @default(autoincrement())
+  branchId         Int @map("branch_id")
+  vendorMaterialId Int @map("vendor_material_id")
+  createdBy        Int? @map("created_by")
+  updatedBy        Int? @map("updated_by")
+  createdAt        Int @default(0) @map("created_at")
+  updatedAt        Int @default(0) @map("updated_at")
+
+  branch         BranchMaster   @relation("branch_vendor_materials", fields: [branchId], references: [id], onDelete: Cascade)
+  vendorMaterial VendorMaterial @relation("vendor_material_branches", fields: [vendorMaterialId], references: [id], onDelete: Cascade)
+
+  @@unique([branchId, vendorMaterialId])
+  @@index([branchId])
+  @@index([vendorMaterialId])
+  @@map("branch_vendor_materials")
+}

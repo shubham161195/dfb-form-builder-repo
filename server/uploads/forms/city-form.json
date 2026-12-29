@@ -1,0 +1,60 @@
+{
+  "formId": "manage-city-form",
+  "title": "City details",
+  "submitUrl": "/forms/manage-cities",
+  "className": "form-manage-city",
+  "fields": [
+    {
+      "name": "name",
+      "id": "manage-city-form-city-name",
+      "label": "City name",
+      "type": "text",
+      "placeholder": "Indore",
+      "validations": {
+        "required": true,
+        "minLength": 2,
+        "maxLength": 100,
+        "customErrorMessage": "City name is required"
+      }
+    },
+    {
+      "name": "district_id",
+      "id": "district-form-district",
+      "className": "field-district",
+      "inputClassName": "input-district",
+      "label": "District",
+      "type": "select",
+      "defaultValue": "",
+      "showInList": false,
+      "optionsSource": {
+        "url": "/districts/active/list",
+        "labelKey": "district_name",
+        "valueKey": "id"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "name": "status",
+      "id": "manage-city-form-status",
+      "label": "Status",
+      "type": "select",
+      "defaultValue": "active",
+      "options": [
+        {
+          "label": "Active",
+          "value": "active"
+        },
+        {
+          "label": "Inactive",
+          "value": "inactive"
+        }
+      ],
+      "validations": {
+        "required": true,
+        "customErrorMessage": "Please select a status"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+/// Role Menu Permission Model
+/// Represents permission flags per role + menu combination
+model RoleMenuPermission {
+  id        Int     @id @default(autoincrement())
+  roleId    Int     @map("role_id")
+  menuId    Int     @map("menu_id")
+  canView   Boolean @default(false) @map("can_view")
+  canAdd    Boolean @default(false) @map("can_add")
+  canEdit   Boolean @default(false) @map("can_edit")
+  canDelete Boolean @default(false) @map("can_delete")
+  canExport   Boolean @default(false) @map("can_export")
+  canStatus   Boolean @default(false) @map("can_status")
+  canApproval Boolean @default(false) @map("can_approval")
+  canImport   Boolean @default(false) @map("can_import")
+  createdAt Int @default(0) @map("created_at")
+  updatedAt Int @default(0) @map("updated_at")
+
+  // Relations
+  role      Role @relation("role_menus", fields: [roleId], references: [id], onDelete: Cascade)
+  menu      Menu @relation("menu_permissions", fields: [menuId], references: [id], onDelete: Cascade)
+
+  @@unique([roleId, menuId])
+  @@index([roleId])
+  @@index([menuId])
+  @@map("role_menu_permissions")
+}

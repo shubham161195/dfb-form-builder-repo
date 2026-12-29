@@ -1,0 +1,5 @@
+
+{
+  "module": "salesInsight",
+  "searchFields": [&#34;reportName&#34;, &#34;storeName&#34;, &#34;productName&#34;, &#34;period&#34;, &#34;mailerNote&#34;]
+}

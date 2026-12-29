@@ -1,0 +1,186 @@
+/// User Master Model
+/// Represents users in the system with authentication and role-based access
+model UserMaster {
+  id           Int       @id @default(autoincrement())
+  name         String
+  email        String    @unique
+  mobile       String?
+  mobileNo2    String?   @map("mobile_no2")
+  remarks      String?
+  photoId      Int?      @map("photo_id")
+  password     String
+  roleId       Int?      @map("role_id")
+  branchId     Int?      @map("branch_id")
+  shiftId      Int?      @map("shift_id")
+  status       String @default("ACTIVE")
+  recordApprovalStatus  String @default("APPROVED") @map("record_approval_status")
+  pendingRequestId      Int?                 @map("pending_request_id")
+  deletedAt    Int?  @map("deleted_at")
+  lastLogin    Int? @map("last_login")
+  createdBy    Int?      @map("created_by")
+  updatedBy    Int?      @map("updated_by")
+  createdAt    Int  @default(0) @map("created_at")
+  updatedAt    Int  @default(0) @map("updated_at")
+
+  // Relations
+  role         Role?             @relation("user_role", fields: [roleId], references: [id], onDelete: SetNull)
+  primaryBranch BranchMaster?    @relation("user_primary_branch", fields: [branchId], references: [id], onDelete: SetNull)
+  photo        FileMetadata?     @relation("user_photo", fields: [photoId], references: [id], onDelete: SetNull)
+  branches     UserBranch[]      @relation("user_branches")
+  createdByUser UserMaster?      @relation("created_by_user", fields: [createdBy], references: [id], onDelete: SetNull)
+  updatedByUser UserMaster?      @relation("updated_by_user", fields: [updatedBy], references: [id], onDelete: SetNull)
+  createdUsers  UserMaster[]     @relation("created_by_user")
+  updatedUsers  UserMaster[]     @relation("updated_by_user")
+  createdRoles  Role[]           @relation("role_created_by")
+  updatedRoles  Role[]           @relation("role_updated_by")
+  createdBranches BranchMaster[] @relation("branch_created_by")
+  updatedBranches BranchMaster[] @relation("branch_updated_by")
+  createdFiles  FileMetadata[]   @relation("file_created_by")
+  updatedFiles  FileMetadata[]   @relation("file_updated_by")
+  shifts     UserShift[]      @relation("user_shifts")
+  primaryShift  ShiftMaster?    @relation("user_primary_shift", fields: [shiftId], references: [id], onDelete: SetNull)
+
+  
+  loginHistory  LoginHistory[] @relation("user_login_history")
+
+  createdStates StateMaster[] @relation("state_master_created_by")
+  updatedStates StateMaster[] @relation("state_master_updated_by")
+
+
+  createdDistricts DistrictMaster[] @relation("district_master_created_by")
+  updatedDistricts DistrictMaster[] @relation("district_master_updated_by")
+
+
+  createdCities CityMaster[] @relation("city_master_created_by")
+  updatedCities CityMaster[] @relation("city_master_updated_by")
+
+  createdDefaultRecipes DefaultRecipeMaster[] @relation("default_recipe_master_created_by")
+  updatedDefaultRecipes DefaultRecipeMaster[] @relation("default_recipe_master_updated_by")
+
+
+  createdSkus SkuMaster[] @relation("sku_master_created_by")
+  updatedSkus SkuMaster[] @relation("sku_master_updated_by")
+
+
+  createdMenuCards MenuCardMaster[] @relation("menu_card_master_created_by")
+  updatedMenuCards MenuCardMaster[] @relation("menu_card_master_updated_by")
+
+  createdRecipes RecipeMaster[] @relation("recipe_master_created_by")
+  updatedRecipes RecipeMaster[] @relation("recipe_master_updated_by")
+
+
+  createdRoTypes RoTypes[] @relation("ro_types_created_by")
+  updatedRoTypes RoTypes[] @relation("ro_types_updated_by")
+
+
+  createdRoOwnershipTypes RoOwnershipType[] @relation("ro_ownership_type_created_by")
+  updatedRoOwnershipTypes RoOwnershipType[] @relation("ro_ownership_type_updated_by")
+
+
+  createdImageLibraries ImageLibrary[] @relation("image_library_created_by")
+  updatedImageLibraries ImageLibrary[] @relation("image_library_updated_by")
+
+
+  createdShiftMasters ShiftMaster[] @relation("shift_master_created_by")
+  updatedShiftMasters ShiftMaster[] @relation("shift_master_updated_by")
+
+
+  createdMaterials Material[] @relation("material_created_by")
+  updatedMaterials Material[] @relation("material_updated_by")
+
+
+  createdVendorMasters VendorMaster[] @relation("vendor_master_created_by")
+  updatedVendorMasters VendorMaster[] @relation("vendor_master_updated_by")
+
+
+
+
+
+
+
+
+
+
+  createdQaComprehensiveFieldCoverage20261105s QaComprehensiveFieldCoverage20261105[] @relation("qa_comprehensive_field_coverage20261105_created_by")
+  updatedQaComprehensiveFieldCoverage20261105s QaComprehensiveFieldCoverage20261105[] @relation("qa_comprehensive_field_coverage20261105_updated_by")
+
+
+  createdDemoFormTestings DemoFormTesting[] @relation("demo_form_testing_created_by")
+  updatedDemoFormTestings DemoFormTesting[] @relation("demo_form_testing_updated_by")
+
+
+  createdStoreMasters StoreMaster[] @relation("store_master_created_by")
+  updatedStoreMasters StoreMaster[] @relation("store_master_updated_by")
+
+
+  createdHqUsers HqUser[] @relation("hq_user_created_by")
+  updatedHqUsers HqUser[] @relation("hq_user_updated_by")
+
+
+  createdCentralVendors CentralVendor[] @relation("central_vendor_created_by")
+  updatedCentralVendors CentralVendor[] @relation("central_vendor_updated_by")
+
+
+  createdProductSkus ProductSku[] @relation("product_sku_created_by")
+  updatedProductSkus ProductSku[] @relation("product_sku_updated_by")
+
+
+  createdCafeRecipes CafeRecipe[] @relation("cafe_recipe_created_by")
+  updatedCafeRecipes CafeRecipe[] @relation("cafe_recipe_updated_by")
+
+
+  createdPricePlans PricePlan[] @relation("price_plan_created_by")
+  updatedPricePlans PricePlan[] @relation("price_plan_updated_by")
+
+
+  createdStoreClusters StoreCluster[] @relation("store_cluster_created_by")
+  updatedStoreClusters StoreCluster[] @relation("store_cluster_updated_by")
+
+
+  createdLoyaltySchemes LoyaltyScheme[] @relation("loyalty_scheme_created_by")
+  updatedLoyaltySchemes LoyaltyScheme[] @relation("loyalty_scheme_updated_by")
+
+
+  createdStoreDevices StoreDevice[] @relation("store_device_created_by")
+  updatedStoreDevices StoreDevice[] @relation("store_device_updated_by")
+
+
+  createdSalesInsights SalesInsight[] @relation("sales_insight_created_by")
+  updatedSalesInsights SalesInsight[] @relation("sales_insight_updated_by")
+
+
+  createdBosStores BosStore[] @relation("bos_store_created_by")
+  updatedBosStores BosStore[] @relation("bos_store_updated_by")
+
+
+  createdStockOrders StockOrder[] @relation("stock_order_created_by")
+  updatedStockOrders StockOrder[] @relation("stock_order_updated_by")
+
+
+  createdStoreStaffAccounts StoreStaffAccount[] @relation("store_staff_account_created_by")
+  updatedStoreStaffAccounts StoreStaffAccount[] @relation("store_staff_account_updated_by")
+
+
+  createdLocalCampaigns LocalCampaign[] @relation("local_campaign_created_by")
+  updatedLocalCampaigns LocalCampaign[] @relation("local_campaign_updated_by")
+
+
+  createdShiftRosters ShiftRoster[] @relation("shift_roster_created_by")
+  updatedShiftRosters ShiftRoster[] @relation("shift_roster_updated_by")
+
+
+  createdOpsReports OpsReport[] @relation("ops_report_created_by")
+  updatedOpsReports OpsReport[] @relation("ops_report_updated_by")
+
+  // HYGEN_USER_RELATIONS
+
+  @@index([email])
+  @@index([roleId])
+  @@index([branchId])
+  @@index([status])
+  @@index([deletedAt])
+  @@index([recordApprovalStatus])
+  @@index([photoId])
+  @@index([shiftId])
+  @@map("user_master")
+}

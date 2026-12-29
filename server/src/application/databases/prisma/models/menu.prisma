@@ -1,0 +1,28 @@
+/// Menu Model
+/// Represents navigation menu items with hierarchical structure
+model Menu {
+  id                    Int                  @id @default(autoincrement())
+  name                  String
+  route                 String
+  parentId              Int?                 @map("parent_id")
+  icon                  String?
+  sortOrder             Int                  @default(0) @map("sort_order")
+  isActive              Boolean              @default(true) @map("is_active")
+  recordApprovalStatus  String @default("APPROVED") @map("record_approval_status")
+  pendingRequestId      Int?                 @map("pending_request_id")
+  deletedAt             Int?            @map("deleted_at")
+  createdAt             Int             @default(0) @map("created_at")
+  updatedAt             Int             @default(0) @map("updated_at")
+
+  // Self-referencing relations for parent-child hierarchy
+  parent          Menu?                @relation("menu_hierarchy", fields: [parentId], references: [id], onDelete: Cascade)
+  children        Menu[]               @relation("menu_hierarchy")
+  rolePermissions RoleMenuPermission[] @relation("menu_permissions")
+
+  @@index([parentId])
+  @@index([route])
+  @@index([isActive])
+  @@index([deletedAt])
+  @@index([recordApprovalStatus])
+  @@map("menus")
+}

@@ -1,0 +1,7 @@
+
+enum ImageLibraryStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("image_library_status_enum")
+}

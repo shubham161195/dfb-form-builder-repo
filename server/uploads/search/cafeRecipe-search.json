@@ -1,0 +1,5 @@
+
+{
+  "module": "cafeRecipe",
+  "searchFields": [&#34;recipeName&#34;, &#34;recipeId&#34;, &#34;skuName&#34;, &#34;details&#34;, &#34;preparationSteps&#34;, &#34;ingredientName&#34;, &#34;unit&#34;, &#34;complianceCertificate&#34;, &#34;versionNo&#34;]
+}

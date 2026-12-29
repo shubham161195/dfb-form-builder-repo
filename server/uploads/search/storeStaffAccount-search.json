@@ -1,0 +1,5 @@
+
+{
+  "module": "storeStaffAccount",
+  "searchFields": [&#34;staffName&#34;, &#34;userId&#34;, &#34;roleName&#34;, &#34;storeName&#34;, &#34;phone&#34;]
+}

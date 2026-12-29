@@ -1,0 +1,5 @@
+
+{
+  "module": "productSku",
+  "searchFields": [&#34;skuName&#34;, &#34;skuId&#34;, &#34;category&#34;, &#34;details&#34;, &#34;startDate&#34;, &#34;endDate&#34;, &#34;sizeVariant&#34;, &#34;recipeName&#34;, &#34;storeAvailability&#34;]
+}

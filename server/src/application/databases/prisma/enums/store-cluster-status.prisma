@@ -1,0 +1,7 @@
+
+enum StoreClusterStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("store_cluster_status_enum")
+}

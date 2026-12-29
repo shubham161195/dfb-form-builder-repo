@@ -1,0 +1,7 @@
+
+enum RoOwnershipTypeStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("ro_ownership_type_status_enum")
+}

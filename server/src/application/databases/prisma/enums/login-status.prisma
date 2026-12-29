@@ -1,0 +1,6 @@
+enum LoginStatus {
+  SUCCESS   @map("success")
+  FAILED    @map("failed")
+
+  @@map("login_status_enum")
+}

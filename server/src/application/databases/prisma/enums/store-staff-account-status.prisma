@@ -1,0 +1,7 @@
+
+enum StoreStaffAccountStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+
+  @@map("store_staff_account_status_enum")
+}

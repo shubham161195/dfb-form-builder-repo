@@ -1,0 +1,319 @@
+{
+  "formId": "branch-form",
+  "title": "Branch details",
+  "submitUrl": "/forms/branches",
+  "className": "form-branch",
+  "fields": [
+    {
+      "name": "branch_name",
+      "id": "branch-form-branch-name",
+      "className": "field-branch-name",
+      "inputClassName": "input-branch-name",
+      "label": "Branch name",
+      "type": "text",
+      "placeholder": "Andheri East",
+      "validations": {
+        "required": true,
+        "minLength": 3,
+        "maxLength": 40
+      }
+    },
+    {
+      "name": "branch_code",
+      "id": "branch-form-branch-code",
+      "className": "field-branch-code",
+      "inputClassName": "input-branch-code",
+      "label": "Branch code",
+      "type": "text",
+      "placeholder": "BR-001",
+      "validations": {
+        "required": true,
+        "maxLength": 20
+      }
+    },
+    {
+      "name": "state_id",
+      "id": "branch-form-state",
+      "className": "field-state",
+      "inputClassName": "input-state",
+      "label": "State",
+      "type": "select",
+      "defaultValue": "",
+      "showInList": false,
+      "optionsSource": {
+        "url": "/states/active/list",
+        "labelKey": "state_name",
+        "valueKey": "id"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "name": "district_id",
+      "id": "branch-form-district",
+      "className": "field-district",
+      "inputClassName": "input-district",
+      "label": "District",
+      "type": "select",
+      "defaultValue": "",
+      "showInList": false,
+      "optionsSource": {
+        "url": "/districts/active/list",
+        "dependsOn": "state_id",
+        "labelKey": "district_name",
+        "valueKey": "id"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "name": "city_id",
+      "id": "branch-form-city",
+      "className": "field-city",
+      "inputClassName": "input-city",
+      "label": "City",
+      "type": "select",
+      "defaultValue": "",
+      "showInList": false,
+      "optionsSource": {
+        "url": "/cities/active/list",
+        "dependsOn": "district_id",
+        "labelKey": "name",
+        "valueKey": "id"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "name": "parent_id",
+      "id": "branch-form-parent",
+      "className": "field-parent",
+      "inputClassName": "input-parent",
+      "label": "Parent branch",
+      "type": "select",
+      "defaultValue": "",
+      "placeholder": "None (root branch)",
+      "showInList": false,
+      "optionsSource": {
+        "url": "/branches/active/list",
+        "labelKey": "branch_name",
+        "valueKey": "id"
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "name": "address",
+      "id": "branch-form-address",
+      "className": "field-address",
+      "inputClassName": "input-address",
+      "label": "Address",
+      "type": "textarea",
+      "placeholder": "123 Coffee Street",
+      "validations": {
+        "required": false,
+        "maxLength": 255
+      }
+    },
+    {
+      "name": "contact_no",
+      "id": "branch-form-contact-no",
+      "className": "field-contact-no",
+      "inputClassName": "input-contact-no",
+      "label": "Contact number",
+      "type": "text",
+      "placeholder": "9876543210",
+      "validations": {
+        "required": false,
+        "maxLength": 20,
+        "patternKey": "phone",
+        "messageKey": "phoneFormat"
+      }
+    },
+    {
+      "name": "pin",
+      "id": "branch-form-pin",
+      "className": "field-pin",
+      "inputClassName": "input-pin",
+      "label": "PIN code",
+      "type": "text",
+      "placeholder": "411001",
+      "showInList": false,
+      "validations": {
+        "required": false,
+        "maxLength": 6,
+        "pattern": "^\\d{6}$",
+        "customErrorMessage": "PIN must be a 6-digit number"
+      }
+    },
+    {
+      "name": "lat",
+      "id": "branch-form-lat",
+      "className": "field-lat",
+      "inputClassName": "input-lat",
+      "label": "Latitude",
+      "type": "text",
+      "placeholder": "18.5204",
+      "showInList": false,
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "name": "long",
+      "id": "branch-form-long",
+      "className": "field-long",
+      "inputClassName": "input-long",
+      "label": "Longitude",
+      "type": "text",
+      "placeholder": "73.8567",
+      "showInList": false,
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "name": "ro_type_id",
+      "id": "branch-form-ro-type",
+      "className": "field-ro-type",
+      "inputClassName": "input-ro-type",
+      "label": "RO type",
+      "type": "select",
+      "defaultValue": "",
+      "placeholder": "None",
+      "showInList": false,
+      "optionsSource": {
+        "url": "/ro-types/active/list",
+        "labelKey": "name",
+        "valueKey": "id"
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "name": "ro_ownership_type_id",
+      "id": "branch-form-ro-ownership-type",
+      "className": "field-ro-ownership-type",
+      "inputClassName": "input-ro-ownership-type",
+      "label": "RO ownership type",
+      "type": "select",
+      "defaultValue": "",
+      "placeholder": "None",
+      "showInList": false,
+      "optionsSource": {
+        "url": "/ro-ownership-types/active/list",
+        "labelKey": "name",
+        "valueKey": "id"
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "name": "menu_card_id",
+      "id": "branch-form-menu-card",
+      "className": "field-menu-card",
+      "inputClassName": "input-menu-card",
+      "label": "Menu card",
+      "type": "select",
+      "defaultValue": "",
+      "placeholder": "None",
+      "showInList": false,
+      "optionsSource": {
+        "url": "/menu-cards/active/list",
+        "labelKey": "name",
+        "valueKey": "id"
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "name": "account_name",
+      "id": "branch-form-account-name",
+      "className": "field-account-name",
+      "inputClassName": "input-account-name",
+      "label": "Account name",
+      "type": "text",
+      "placeholder": "Acme Cafe",
+      "showInList": false,
+      "validations": {
+        "required": false,
+        "maxLength": 150
+      }
+    },
+    {
+      "name": "account_number",
+      "id": "branch-form-account-number",
+      "className": "field-account-number",
+      "inputClassName": "input-account-number",
+      "label": "Account number",
+      "type": "text",
+      "placeholder": "1234567890",
+      "showInList": false,
+      "validations": {
+        "required": false,
+        "maxLength": 50
+      }
+    },
+    {
+      "name": "ifsc",
+      "id": "branch-form-ifsc",
+      "className": "field-ifsc",
+      "inputClassName": "input-ifsc",
+      "label": "IFSC code",
+      "type": "text",
+      "placeholder": "HDFC0001234",
+      "showInList": false,
+      "validations": {
+        "required": false,
+        "maxLength": 11,
+        "pattern": "^[A-Za-z]{4}0[A-Za-z0-9]{6}$",
+        "customErrorMessage": "IFSC must match format ABCD0123456"
+      }
+    },
+    {
+      "name": "upi_id",
+      "id": "branch-form-upi-id",
+      "className": "field-upi-id",
+      "inputClassName": "input-upi-id",
+      "label": "UPI ID",
+      "type": "text",
+      "placeholder": "acme@hdfc",
+      "showInList": false,
+      "validations": {
+        "required": false,
+        "maxLength": 100,
+        "pattern": "^[\\w.\\-]{2,256}@[a-zA-Z]{2,64}$",
+        "customErrorMessage": "UPI ID must be in format user@bank"
+      }
+    },
+    {
+      "name": "status",
+      "id": "branch-form-status",
+      "className": "field-status",
+      "inputClassName": "input-status",
+      "label": "Status",
+      "type": "select",
+      "defaultValue": "active",
+      "options": [
+        {
+          "label": "Active",
+          "value": "active"
+        },
+        {
+          "label": "Inactive",
+          "value": "inactive"
+        }
+      ],
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

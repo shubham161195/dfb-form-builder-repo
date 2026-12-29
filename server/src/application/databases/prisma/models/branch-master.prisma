@@ -1,0 +1,65 @@
+/// Branch Master Model
+/// Represents organizational branches with hierarchical parent-child structure
+model BranchMaster {
+  id           Int     @id @default(autoincrement())
+  branchName   String  @map("branch_name")
+  branchCode   String  @map("branch_code")
+  address      String?
+  contactNo    String? @map("contact_no")
+  stateId      Int?    @map("state_id")
+  districtId   Int?    @map("district_id")
+  cityId       Int?    @map("city_id")
+  pin                 String?   @map("pin")
+  lat                 Decimal?  @map("lat")
+  long                Decimal?  @map("long")
+  roTypeId            Int?      @map("ro_type_id")
+  roOwnershipTypeId   Int?      @map("ro_ownership_type_id")
+  menuCardId          Int?      @map("menu_card_id")
+  accountName         String?   @map("account_name")
+  accountNumber       String?   @map("account_number")
+  ifsc                String?   @map("ifsc")
+  upiId               String?   @map("upi_id")
+  parentId     Int?    @map("parent_id")
+  status       String @default("ACTIVE")
+  recordApprovalStatus  String @default("APPROVED") @map("record_approval_status")
+  pendingRequestId      Int?                 @map("pending_request_id")
+  deletedAt    Int? @map("deleted_at")
+  createdBy    Int?    @map("created_by")
+  updatedBy    Int?    @map("updated_by")
+  createdAt    Int @default(0) @map("created_at")
+  updatedAt    Int @default(0) @map("updated_at")
+
+  state        StateMaster?    @relation("branch_master_state", fields: [stateId], references: [id], onDelete: SetNull)
+  district     DistrictMaster? @relation("branch_master_district", fields: [districtId], references: [id], onDelete: SetNull)
+  city         CityMaster?     @relation("branch_master_city", fields: [cityId], references: [id], onDelete: SetNull)
+  roType          RoTypes?          @relation("branch_master_ro_type", fields: [roTypeId], references: [id], onDelete: SetNull)
+  roOwnershipType RoOwnershipType?  @relation("branch_master_ro_ownership_type", fields: [roOwnershipTypeId], references: [id], onDelete: SetNull)
+  menuCard        MenuCardMaster?   @relation("branch_master_menu_card", fields: [menuCardId], references: [id], onDelete: SetNull)
+  parent       BranchMaster?  @relation("branch_hierarchy", fields: [parentId], references: [id], onDelete: SetNull)
+  children     BranchMaster[] @relation("branch_hierarchy")
+
+  // Relations
+  users        UserMaster[] @relation("user_primary_branch")
+  userBranches UserBranch[] @relation("branch_users")
+  branchVendorSkus       BranchVendorSku[]      @relation("branch_vendor_skus")
+  branchVendorMaterials  BranchVendorMaterial[] @relation("branch_vendor_materials")
+  createdByUser UserMaster? @relation("branch_created_by", fields: [createdBy], references: [id], onDelete: SetNull)
+  updatedByUser UserMaster? @relation("branch_updated_by", fields: [updatedBy], references: [id], onDelete: SetNull)
+
+  @@index([branchCode])
+
+
+  shift_masters ShiftMaster[] @relation("shift_master_branch")
+
+  @@index([status])
+  @@index([parentId])
+  @@index([stateId])
+  @@index([districtId])
+  @@index([cityId])
+  @@index([roTypeId])
+  @@index([roOwnershipTypeId])
+  @@index([menuCardId])
+  @@index([deletedAt])
+  @@index([recordApprovalStatus])
+  @@map("branch_masters")
+}

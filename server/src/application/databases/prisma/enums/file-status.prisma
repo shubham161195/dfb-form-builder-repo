@@ -1,0 +1,7 @@
+enum FileStatus {
+  ACTIVE    @map("active")
+  INACTIVE  @map("inactive")
+  DELETED   @map("deleted")
+
+  @@map("file_status_enum")
+}

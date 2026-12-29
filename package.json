@@ -1,0 +1,50 @@
+{
+  "name": "becafe-nextjs",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "next dev --port 5174",
+    "build": "next build",
+    "start": "next start --port 5174",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "scaffold": "hygen",
+    "unscaffold": "node scripts/remove-module.cjs",
+    "server:dev": "npm --prefix server run dev",
+    "server:migrate": "npm --prefix server run sqlite:migrate-data",
+    "db:architecture": "npm --prefix server run db:architecture"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.4.0",
+    "@tanstack/react-query": "^5.101.2",
+    "@tanstack/react-table": "^8.21.3",
+    "axios": "^1.18.1",
+    "next": "^15.5.9",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-dropzone": "^19.1.1",
+    "react-hook-form": "^7.80.0",
+    "react-router-dom": "^7.18.1",
+    "sonner": "^2.0.7",
+    "zod": "^4.4.3",
+    "zustand": "^5.0.14"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^10.6.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.7.0",
+    "hygen": "^6.2.11",
+    "jsdom": "^29.1.1",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.62.0",
+    "vitest": "^4.1.10"
+  }
+}

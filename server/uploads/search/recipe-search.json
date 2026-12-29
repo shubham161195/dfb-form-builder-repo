@@ -1,0 +1,4 @@
+{
+  "module": "recipe",
+  "searchFields": ["version", "recipeName"]
+}

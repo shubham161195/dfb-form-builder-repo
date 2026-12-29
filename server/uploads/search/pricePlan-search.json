@@ -1,0 +1,5 @@
+
+{
+  "module": "pricePlan",
+  "searchFields": [&#34;skuName&#34;, &#34;clusterName&#34;, &#34;channel&#34;, &#34;region&#34;, &#34;storeName&#34;, &#34;startDate&#34;, &#34;endDate&#34;]
+}

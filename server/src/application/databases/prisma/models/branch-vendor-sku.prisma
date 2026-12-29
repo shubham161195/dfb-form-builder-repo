@@ -1,0 +1,19 @@
+/// Branch–VendorSku junction
+/// Many-to-many relation between branches and vendor_skus rows
+model BranchVendorSku {
+  id           Int @id @default(autoincrement())
+  branchId     Int @map("branch_id")
+  vendorSkuId  Int @map("vendor_sku_id")
+  createdBy    Int? @map("created_by")
+  updatedBy    Int? @map("updated_by")
+  createdAt    Int @default(0) @map("created_at")
+  updatedAt    Int @default(0) @map("updated_at")
+
+  branch    BranchMaster @relation("branch_vendor_skus", fields: [branchId], references: [id], onDelete: Cascade)
+  vendorSku VendorSku    @relation("vendor_sku_branches", fields: [vendorSkuId], references: [id], onDelete: Cascade)
+
+  @@unique([branchId, vendorSkuId])
+  @@index([branchId])
+  @@index([vendorSkuId])
+  @@map("branch_vendor_skus")
+}

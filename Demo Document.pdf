@@ -1,0 +1,274 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 6 0 R 8 0 R 10 0 R 12 0 R ] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 3548 >>
+stream
+0.090 0.235 0.349 rg 0.090 0.235 0.349 RG 0 786 595 56 re B
+BT /F2 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 52 813 Tm (DYNAMIC FORM BUILDER) Tj ET
+BT /F2 8 Tf 0.843 0.910 0.933 rg 1 0 0 1 398 814 Tm (MANAGER DEMO  /  01) Tj ET
+0.863 0.898 0.937 RG 0.6 w 52 60 m 543 60 l S
+BT /F1 8 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 39 Tm (Knowledge Transfer  |  Demo briefing) Tj ET
+BT /F1 8 Tf 0.361 0.439 0.525 rg 1 0 0 1 500 39 Tm (PAGE 1 OF 4) Tj ET
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 52 734 Tm (A CONFIGURABLE PATH FROM FORM TO WORKING MODULE) Tj ET
+BT /F2 34 Tf 0.090 0.235 0.349 rg 1 0 0 1 52 675 Tm (Dynamic Form) Tj ET
+BT /F2 34 Tf 0.078 0.490 0.471 rg 1 0 0 1 52 634 Tm (Builder) Tj ET
+BT /F1 13 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 597 Tm (A practical demonstration of how approved form definitions become) Tj ET
+BT /F1 13 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 578 Tm (validated data-entry experiences and generated CRUD modules inside) Tj ET
+BT /F1 13 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 559 Tm (the existing application architecture.) Tj ET
+0.090 0.235 0.349 rg 0.090 0.235 0.349 RG 52 422 491 98 re B
+BT /F2 13 Tf 1.000 1.000 1.000 rg 1 0 0 1 72 487 Tm (DEFINE ONCE. VALIDATE. PUBLISH. GENERATE.) Tj ET
+BT /F1 9 Tf 0.882 0.929 0.945 rg 1 0 0 1 72 462 Tm (Business configuration for common data-capture needs, with developers retaining control of) Tj ET
+BT /F1 9 Tf 0.882 0.929 0.945 rg 1 0 0 1 72 449 Tm (APIs, data models, migrations, deployment, and access policy.) Tj ET
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 52 385 Tm (THE FOUR-STEP VALUE) Tj ET
+0.953 0.969 0.980 rg 0.863 0.898 0.937 RG 52 280 235 92 re B
+BT /F2 16 Tf 0.078 0.490 0.471 rg 1 0 0 1 66 343 Tm (01) Tj ET
+BT /F2 10.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 66 322.5 Tm (Configure) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 307.5 Tm (Choose fields, validations, data sources,) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 295.5 Tm (module URL, and metadata.) Tj ET
+0.953 0.969 0.980 rg 0.863 0.898 0.937 RG 304 280 239 92 re B
+BT /F2 16 Tf 0.078 0.490 0.471 rg 1 0 0 1 318 343 Tm (02) Tj ET
+BT /F2 10.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 318 322.5 Tm (Publish) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 307.5 Tm (Review the preview, save a draft, and publish) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 295.5 Tm (an immutable version.) Tj ET
+0.953 0.969 0.980 rg 0.863 0.898 0.937 RG 52 173 235 92 re B
+BT /F2 16 Tf 0.078 0.490 0.471 rg 1 0 0 1 66 236 Tm (03) Tj ET
+BT /F2 10.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 66 215.5 Tm (Generate) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 200.5 Tm (Queue backend scaffolding, apply schema) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 188.5 Tm (changes, and create the frontend feature.) Tj ET
+0.953 0.969 0.980 rg 0.863 0.898 0.937 RG 304 173 239 92 re B
+BT /F2 16 Tf 0.078 0.490 0.471 rg 1 0 0 1 318 236 Tm (04) Tj ET
+BT /F2 10.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 318 215.5 Tm (Govern) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 200.5 Tm (Apply role/action permissions, operational) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 188.5 Tm (review, and safe deployment practices.) Tj ET
+0.933 0.969 0.965 rg 0.824 0.910 0.898 RG 52 93 491 58 re B
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 66 132 Tm (DEMO OBJECTIVE) Tj ET
+BT /F1 8.5 Tf 0.090 0.157 0.243 rg 1 0 0 1 66 115.5 Tm (Show the journey from a form draft to a usable, permission-aware CRUD screen - and clarify who owns the) Tj ET
+BT /F1 8.5 Tf 0.090 0.157 0.243 rg 1 0 0 1 66 103.5 Tm (remaining platform and developer steps.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4449 >>
+stream
+0.090 0.235 0.349 rg 0.090 0.235 0.349 RG 0 786 595 56 re B
+BT /F2 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 52 813 Tm (DYNAMIC FORM BUILDER) Tj ET
+BT /F2 8 Tf 0.843 0.910 0.933 rg 1 0 0 1 398 814 Tm (MANAGER DEMO  /  02) Tj ET
+0.863 0.898 0.937 RG 0.6 w 52 60 m 543 60 l S
+BT /F1 8 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 39 Tm (Knowledge Transfer  |  Demo briefing) Tj ET
+BT /F1 8 Tf 0.361 0.439 0.525 rg 1 0 0 1 500 39 Tm (PAGE 2 OF 4) Tj ET
+BT /F2 23 Tf 0.090 0.235 0.349 rg 1 0 0 1 52 725 Tm (What the capability delivers) Tj ET
+BT /F1 9.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 706.5 Tm (This is an extension of the existing React admin and Node API, not a standalone low-code platform.) Tj ET
+BT /F1 9.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 692.44 Tm (Generated code follows the host application patterns.) Tj ET
+0.953 0.969 0.980 rg 0.863 0.898 0.937 RG 52 576 235 92 re B
+BT /F2 10.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 66 643.5 Tm (Organisation) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 628.5 Tm (Shorter turnaround for standard data-entry) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 616.5 Tm (modules; consistent validation and clearer) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 604.5 Tm (form version history.) Tj ET
+0.953 0.969 0.980 rg 0.863 0.898 0.937 RG 304 576 239 92 re B
+BT /F2 10.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 318 643.5 Tm (Developers) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 628.5 Tm (Reusable catalogs, repeatable scaffolding,) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 616.5 Tm (standard APIs, generated migrations, and less) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 604.5 Tm (repetitive CRUD work.) Tj ET
+0.953 0.969 0.980 rg 0.863 0.898 0.937 RG 52 469 235 92 re B
+BT /F2 10.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 66 536.5 Tm (Administrators) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 521.5 Tm (Compose fields and rules, preview a form, save) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 509.5 Tm (drafts, publish versions, and request a) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 497.5 Tm (module.) Tj ET
+0.953 0.969 0.980 rg 0.863 0.898 0.937 RG 304 469 239 92 re B
+BT /F2 10.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 318 536.5 Tm (Operators) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 521.5 Tm (Inspect job status, worker output, migrations,) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 509.5 Tm (API health, generated CRUD, and permissions.) Tj ET
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 52 432 Tm (LIVE DEMO RUN OF SHOW) Tj ET
+BT /F2 9 Tf 0.078 0.490 0.471 rg 1 0 0 1 54 405 Tm (01) Tj ET
+BT /F2 9.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 82 404.5 Tm (Open Forms) Tj ET
+BT /F1 8.3 Tf 0.361 0.439 0.525 rg 1 0 0 1 82 391.7 Tm (Show a disposable sample and the required, unique module URL.) Tj ET
+BT /F2 9 Tf 0.078 0.490 0.471 rg 1 0 0 1 54 353 Tm (02) Tj ET
+BT /F2 9.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 82 352.5 Tm (Inspect definition) Tj ET
+BT /F1 8.3 Tf 0.361 0.439 0.525 rg 1 0 0 1 82 339.7 Tm (Show fields, constraints, preview, and State -> District -> City if reference APIs are ready.) Tj ET
+BT /F2 9 Tf 0.078 0.490 0.471 rg 1 0 0 1 54 301 Tm (03) Tj ET
+BT /F2 9.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 82 300.5 Tm (Save and publish) Tj ET
+BT /F1 8.3 Tf 0.361 0.439 0.525 rg 1 0 0 1 82 287.7 Tm (Explain versioned publishing; later edits begin as a new draft.) Tj ET
+BT /F2 9 Tf 0.078 0.490 0.471 rg 1 0 0 1 54 249 Tm (04) Tj ET
+BT /F2 9.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 82 248.5 Tm (Create backend module) Tj ET
+BT /F1 8.3 Tf 0.361 0.439 0.525 rg 1 0 0 1 82 235.7 Tm (Show queued versus running and the host worker; wait for migration, restart, and health.) Tj ET
+BT /F2 9 Tf 0.078 0.490 0.471 rg 1 0 0 1 54 197 Tm (05) Tj ET
+BT /F2 9.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 82 196.5 Tm (Create frontend module) Tj ET
+BT /F1 8.3 Tf 0.361 0.439 0.525 rg 1 0 0 1 82 183.7 Tm (Choose popup or dedicated Create/Edit pages; set menu/action access.) Tj ET
+BT /F2 9 Tf 0.078 0.490 0.471 rg 1 0 0 1 54 145 Tm (06) Tj ET
+BT /F2 9.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 82 144.5 Tm (Verify CRUD) Tj ET
+BT /F1 8.3 Tf 0.361 0.439 0.525 rg 1 0 0 1 82 131.7 Tm (Create, list, edit, delete a synthetic record, and explain least-privilege testing.) Tj ET
+1.000 0.969 0.914 rg 0.941 0.843 0.663 RG 52 68 491 25 re B
+BT /F2 8 Tf 0.482 0.349 0.114 rg 1 0 0 1 64 78 Tm (Use synthetic records and a disposable environment. Never demo with personal or confidential data.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 5710 >>
+stream
+0.090 0.235 0.349 rg 0.090 0.235 0.349 RG 0 786 595 56 re B
+BT /F2 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 52 813 Tm (DYNAMIC FORM BUILDER) Tj ET
+BT /F2 8 Tf 0.843 0.910 0.933 rg 1 0 0 1 398 814 Tm (MANAGER DEMO  /  03) Tj ET
+0.863 0.898 0.937 RG 0.6 w 52 60 m 543 60 l S
+BT /F1 8 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 39 Tm (Knowledge Transfer  |  Demo briefing) Tj ET
+BT /F1 8 Tf 0.361 0.439 0.525 rg 1 0 0 1 500 39 Tm (PAGE 3 OF 4) Tj ET
+BT /F2 23 Tf 0.090 0.235 0.349 rg 1 0 0 1 52 725 Tm (How the workflow fits together) Tj ET
+BT /F1 9.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 706.5 Tm (Backend generation runs as a queued host-side job because the API container cannot launch) Tj ET
+BT /F1 9.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 692.44 Tm (processes on the Docker host.) Tj ET
+0.933 0.957 0.973 rg 0.863 0.898 0.937 RG 52 595 87 67 re B
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 59 642 Tm (React Admin) Tj ET
+BT /F1 7.3 Tf 0.090 0.235 0.349 rg 1 0 0 1 59 623.7 Tm (Form draft /) Tj ET
+BT /F1 7.3 Tf 0.090 0.235 0.349 rg 1 0 0 1 59 613.7 Tm (publish) Tj ET
+BT /F2 11 Tf 0.361 0.439 0.525 rg 1 0 0 1 141 626 Tm (>) Tj ET
+0.933 0.957 0.973 rg 0.863 0.898 0.937 RG 153 595 87 67 re B
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 160 642 Tm (Node API) Tj ET
+BT /F1 7.3 Tf 0.090 0.235 0.349 rg 1 0 0 1 160 623.7 Tm (Catalog +) Tj ET
+BT /F1 7.3 Tf 0.090 0.235 0.349 rg 1 0 0 1 160 613.7 Tm (validation) Tj ET
+BT /F2 11 Tf 0.361 0.439 0.525 rg 1 0 0 1 242 626 Tm (>) Tj ET
+0.933 0.957 0.973 rg 0.863 0.898 0.937 RG 254 595 87 67 re B
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 261 642 Tm (Host Worker) Tj ET
+BT /F1 7.3 Tf 0.090 0.235 0.349 rg 1 0 0 1 261 623.7 Tm (Hygen + migration) Tj ET
+BT /F2 11 Tf 0.361 0.439 0.525 rg 1 0 0 1 343 626 Tm (>) Tj ET
+0.933 0.957 0.973 rg 0.863 0.898 0.937 RG 355 595 87 67 re B
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 362 642 Tm (Compose) Tj ET
+BT /F1 7.3 Tf 0.090 0.235 0.349 rg 1 0 0 1 362 623.7 Tm (Build + health) Tj ET
+BT /F2 11 Tf 0.361 0.439 0.525 rg 1 0 0 1 444 626 Tm (>) Tj ET
+0.933 0.957 0.973 rg 0.863 0.898 0.937 RG 456 595 87 67 re B
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 463 642 Tm (React Generator) Tj ET
+BT /F1 7.3 Tf 0.090 0.235 0.349 rg 1 0 0 1 463 623.7 Tm (Feature + menu) Tj ET
+BT /F1 8.7 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 570.3 Tm (PostgreSQL/Prisma is used for conventional application CRUD. Cassandra stores dynamic form builder data and) Tj ET
+BT /F1 8.7 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 557.8 Tm (related records. The worker applies schema changes, rebuilds/restarts Compose, and waits for backend health.) Tj ET
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 52 513 Tm (RBAC: DISTINGUISH UI AFFORDANCES FROM SERVER ENFORCEMENT) Tj ET
+0.090 0.235 0.349 rg 0.090 0.235 0.349 RG 52 476 491 24 re B
+BT /F2 7.5 Tf 1.000 1.000 1.000 rg 1 0 0 1 60 486.5 Tm (LAYER) Tj ET
+BT /F2 7.5 Tf 1.000 1.000 1.000 rg 1 0 0 1 157 486.5 Tm (BEHAVIOUR) Tj ET
+BT /F2 7.5 Tf 1.000 1.000 1.000 rg 1 0 0 1 360 486.5 Tm (VERIFY) Tj ET
+0.953 0.969 0.980 rg 0.863 0.898 0.937 RG 52 418 491 58 re B
+BT /F1 8 Tf 0.090 0.235 0.349 rg 1 0 0 1 60 460 Tm (Sidebar / route) Tj ET
+BT /F1 7.6 Tf 0.090 0.157 0.243 rg 1 0 0 1 157 460.4 Tm (Menus come from the backend; route guards use) Tj ET
+BT /F1 7.6 Tf 0.090 0.157 0.243 rg 1 0 0 1 157 449.9 Tm (permissions.) Tj ET
+BT /F1 7.6 Tf 0.361 0.439 0.525 rg 1 0 0 1 360 460.4 Tm (Verify menu assignment and view permission.) Tj ET
+1.000 1.000 1.000 rg 0.863 0.898 0.937 RG 52 360 491 58 re B
+BT /F1 8 Tf 0.090 0.235 0.349 rg 1 0 0 1 60 402 Tm (Form Builder APIs) Tj ET
+BT /F1 7.6 Tf 0.090 0.157 0.243 rg 1 0 0 1 157 402.4 Tm (Administration endpoints use server-side admin) Tj ET
+BT /F1 7.6 Tf 0.090 0.157 0.243 rg 1 0 0 1 157 391.9 Tm (authorization.) Tj ET
+BT /F1 7.6 Tf 0.361 0.439 0.525 rg 1 0 0 1 360 402.4 Tm (A menu grant alone is insufficient; verify) Tj ET
+BT /F1 7.6 Tf 0.361 0.439 0.525 rg 1 0 0 1 360 391.9 Tm (admin role.) Tj ET
+0.953 0.969 0.980 rg 0.863 0.898 0.937 RG 52 302 491 58 re B
+BT /F1 8 Tf 0.090 0.235 0.349 rg 1 0 0 1 60 344 Tm (Generated CRUD) Tj ET
+BT /F1 7.6 Tf 0.090 0.157 0.243 rg 1 0 0 1 157 344.4 Tm (Actions are wired to the app role/menu/action) Tj ET
+BT /F1 7.6 Tf 0.090 0.157 0.243 rg 1 0 0 1 157 333.9 Tm (system.) Tj ET
+BT /F1 7.6 Tf 0.361 0.439 0.525 rg 1 0 0 1 360 344.4 Tm (Grant least privilege; verify server) Tj ET
+BT /F1 7.6 Tf 0.361 0.439 0.525 rg 1 0 0 1 360 333.9 Tm (enforcement.) Tj ET
+1.000 1.000 1.000 rg 0.863 0.898 0.937 RG 52 244 491 58 re B
+BT /F1 8 Tf 0.090 0.235 0.349 rg 1 0 0 1 60 286 Tm (Runtime / job APIs) Tj ET
+BT /F1 7.6 Tf 0.090 0.157 0.243 rg 1 0 0 1 157 286.4 Tm (Some routes use optional authentication in the) Tj ET
+BT /F1 7.6 Tf 0.090 0.157 0.243 rg 1 0 0 1 157 275.9 Tm (current route table.) Tj ET
+BT /F1 7.6 Tf 0.361 0.439 0.525 rg 1 0 0 1 360 286.4 Tm (Review exposure, API keys, rate limits, and) Tj ET
+BT /F1 7.6 Tf 0.361 0.439 0.525 rg 1 0 0 1 360 275.9 Tm (job authorization.) Tj ET
+0.933 0.969 0.965 rg 0.824 0.910 0.898 RG 52 105 491 112 re B
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 66 193 Tm (GOVERNANCE TAKEAWAY) Tj ET
+BT /F1 9 Tf 0.090 0.157 0.243 rg 1 0 0 1 66 172 Tm (The organisation owns purpose, data classification, retention, and approved access.) Tj ET
+BT /F1 9 Tf 0.090 0.157 0.243 rg 1 0 0 1 66 159 Tm (Developers/platform teams own integrations, migrations, secrets, worker operations, deployment,) Tj ET
+BT /F1 9 Tf 0.090 0.157 0.243 rg 1 0 0 1 66 146 Tm (and security review of generated routes.) Tj ET
+BT /F1 8 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 128 Tm (Seeded roles include super_admin, Manager, and User. Do not infer builder API access from a visible menu;) Tj ET
+BT /F1 8 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 117 Tm (verify server authorization too.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 4722 >>
+stream
+0.090 0.235 0.349 rg 0.090 0.235 0.349 RG 0 786 595 56 re B
+BT /F2 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 52 813 Tm (DYNAMIC FORM BUILDER) Tj ET
+BT /F2 8 Tf 0.843 0.910 0.933 rg 1 0 0 1 398 814 Tm (MANAGER DEMO  /  04) Tj ET
+0.863 0.898 0.937 RG 0.6 w 52 60 m 543 60 l S
+BT /F1 8 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 39 Tm (Knowledge Transfer  |  Demo briefing) Tj ET
+BT /F1 8 Tf 0.361 0.439 0.525 rg 1 0 0 1 500 39 Tm (PAGE 4 OF 4) Tj ET
+BT /F2 23 Tf 0.090 0.235 0.349 rg 1 0 0 1 52 725 Tm (What it takes to adopt safely) Tj ET
+BT /F1 9.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 706.5 Tm (Start with a pilot in a disposable environment. The developer tool accelerates repeatable work; it) Tj ET
+BT /F1 9.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 52 692.44 Tm (does not remove deployment and governance responsibilities.) Tj ET
+0.953 0.969 0.980 rg 0.863 0.898 0.937 RG 52 570 235 98 re B
+BT /F2 10.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 66 643.5 Tm (Environment) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 628.5 Tm (Node.js 24+, npm, Git, Docker Compose v2,) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 616.5 Tm (PostgreSQL, Cassandra, and project-specific) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 604.5 Tm (local configuration. Redis is configurable.) Tj ET
+0.953 0.969 0.980 rg 0.863 0.898 0.937 RG 304 570 239 98 re B
+BT /F2 10.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 318 643.5 Tm (People) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 628.5 Tm (Product/data owner, platform operator for) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 616.5 Tm (Docker and worker, developer for) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 604.5 Tm (APIs/schema/templates, and form steward.) Tj ET
+0.953 0.969 0.980 rg 0.863 0.898 0.937 RG 52 457 235 98 re B
+BT /F2 10.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 66 530.5 Tm (Controls) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 515.5 Tm (Unique secrets, backups, reviewed migrations,) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 503.5 Tm (least privilege, synthetic data, health) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 66 491.5 Tm (checks, and rollback plan.) Tj ET
+0.953 0.969 0.980 rg 0.863 0.898 0.937 RG 304 457 239 98 re B
+BT /F2 10.5 Tf 0.090 0.235 0.349 rg 1 0 0 1 318 530.5 Tm (Integration) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 515.5 Tm (Align route/API/auth contracts, catalogs,) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 503.5 Tm (reference API shapes, database schema, and RBAC) Tj ET
+BT /F1 8.5 Tf 0.361 0.439 0.525 rg 1 0 0 1 318 491.5 Tm (before merging.) Tj ET
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 52 420 Tm (OPERATIONAL TRUTHS) Tj ET
+BT /F2 9 Tf 0.078 0.490 0.471 rg 1 0 0 1 56 393 Tm (-) Tj ET
+BT /F1 8.6 Tf 0.090 0.157 0.243 rg 1 0 0 1 72 393.4 Tm (Backend generation requires a running host worker.) Tj ET
+BT /F2 9 Tf 0.078 0.490 0.471 rg 1 0 0 1 56 362 Tm (-) Tj ET
+BT /F1 8.6 Tf 0.090 0.157 0.243 rg 1 0 0 1 72 362.4 Tm (Compose rebuild/restart may briefly interrupt the API; users might need to sign in again.) Tj ET
+BT /F2 9 Tf 0.078 0.490 0.471 rg 1 0 0 1 56 331 Tm (-) Tj ET
+BT /F1 8.6 Tf 0.090 0.157 0.243 rg 1 0 0 1 72 331.4 Tm (A completed job still needs a CRUD and permission check.) Tj ET
+BT /F2 9 Tf 0.078 0.490 0.471 rg 1 0 0 1 56 300 Tm (-) Tj ET
+BT /F1 8.6 Tf 0.090 0.157 0.243 rg 1 0 0 1 72 300.4 Tm (There is no failure-proof one-command merge for an arbitrary host project.) Tj ET
+BT /F2 9 Tf 0.078 0.490 0.471 rg 1 0 0 1 56 269 Tm (-) Tj ET
+BT /F1 8.6 Tf 0.090 0.157 0.243 rg 1 0 0 1 72 269.4 Tm (Production needs a deployment strategy designed for its availability target.) Tj ET
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 52 230 Tm (RECOMMENDED NEXT STEPS) Tj ET
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 56 204 Tm (1) Tj ET
+BT /F1 8 Tf 0.361 0.439 0.525 rg 1 0 0 1 74 204 Tm (Agree on pilot, data owner, synthetic dataset, and least-privilege role matrix.) Tj ET
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 56 172 Tm (2) Tj ET
+BT /F1 8 Tf 0.361 0.439 0.525 rg 1 0 0 1 74 172 Tm (Run the demo and measure time from definition to verified CRUD.) Tj ET
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 56 140 Tm (3) Tj ET
+BT /F1 8 Tf 0.361 0.439 0.525 rg 1 0 0 1 74 140 Tm (Review optional-auth module-generation routes and harden before broader access.) Tj ET
+BT /F2 8 Tf 0.078 0.490 0.471 rg 1 0 0 1 56 108 Tm (4) Tj ET
+BT /F1 8 Tf 0.361 0.439 0.525 rg 1 0 0 1 74 108 Tm (Approve production secrets, backups, migration review, monitoring, worker supervision, and rollback.) Tj ET
+0.863 0.898 0.937 rg 0.863 0.898 0.937 RG 52 82 491 1 re B
+BT /F2 7.8 Tf 0.090 0.235 0.349 rg 1 0 0 1 52 70.2 Tm (Closing: accelerate repeatable CRUD, with engineering review and operational ownership.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000143 00000 n 
+0000000240 00000 n 
+0000000342 00000 n 
+0000003942 00000 n 
+0000004078 00000 n 
+0000008579 00000 n 
+0000008715 00000 n 
+0000014477 00000 n 
+0000014614 00000 n 
+0000019389 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+19527
+%%EOF

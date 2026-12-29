@@ -1,0 +1,60 @@
+{
+  "formId": "manage-state-form",
+  "title": "State details",
+  "submitUrl": "/forms/manage-states",
+  "className": "form-manage-state",
+  "fields": [
+    {
+      "name": "state_name",
+      "id": "manage-state-form-state-name",
+      "label": "State name",
+      "type": "text",
+      "placeholder": "Maharashtra",
+      "validations": {
+        "required": true,
+        "minLength": 2,
+        "maxLength": 100,
+        "customErrorMessage": "State name is required"
+      }
+    },
+    {
+      "name": "state_code",
+      "id": "manage-state-form-state-code",
+      "label": "State code",
+      "type": "text",
+      "placeholder": "MH",
+      "validations": {
+        "required": true,
+        "pattern": "^[A-Z]{2,3}$",
+        "customErrorMessage": "State code must be 2-3 uppercase letters"
+      }
+    },
+    {
+      "name": "gst_state_code",
+      "id": "manage-state-form-gst-state-code",
+      "label": "GST state code",
+      "type": "text",
+      "placeholder": "27",
+      "validations": {
+        "required": true,
+        "pattern": "^[0-9]{2}$",
+        "customErrorMessage": "GST state code must be exactly 2 digits"
+      }
+    },
+    {
+      "name": "status",
+      "id": "manage-state-form-status",
+      "label": "Status",
+      "type": "select",
+      "defaultValue": "active",
+      "options": [
+        { "label": "Active", "value": "active" },
+        { "label": "Inactive", "value": "inactive" }
+      ],
+      "validations": {
+        "required": true,
+        "customErrorMessage": "Please select a status"
+      }
+    }
+  ]
+}

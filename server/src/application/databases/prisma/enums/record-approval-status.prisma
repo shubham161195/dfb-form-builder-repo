@@ -1,0 +1,7 @@
+enum RecordApprovalStatus {
+  PENDING  @map("pending")
+  APPROVED @map("approved")
+  REJECTED @map("rejected")
+
+  @@map("record_approval_status_enum")
+}
